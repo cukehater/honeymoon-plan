@@ -41,6 +41,17 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - 새 의존성을 추가하기 전에 확인을 받는다.
 - `.env*`, `pnpm-lock.yaml`, `.git/`은 직접 읽거나 고치지 않는다(훅이 막는다).
 
+## 데이터 규칙
+
+- 일정 설명은 `docs/itinerary-description-rules.md`를 따른다.
+- 빈 시간 일정 추천 우선순위: 1) 현재 위치에서 가까운 곳 2) `docs/todo-skipped.md` 항목 3) 자유 추천. 가까운 곳 중에서는 `docs/todo-skipped.md` 항목을 먼저 제안한다.
+- `docs/todo-skipped.md` 항목이 일정에 확정되면(일정 추가 또는 방문) 그 항목을 문서에서 지운다.
+- 새 지출은 일정·지출·예약 탭에 함께 반영한다(시드와 DB 모두).
+  - 시각이나 장소를 모르면 추측하지 않고 사용자에게 먼저 묻는다.
+  - 지출 탭: `expense` 행을 추가하고 `itineraryItemId`로 일정에 연결한다.
+  - 일정 탭: 맞는 일정이 없으면 지출 내용으로 일정 항목을 새로 만든다.
+  - 예약 탭: 예약과 관련된 지출이면 `booking` 행도 추가한다.
+
 ## 상태
 
 `docs/progress.md`가 세션을 넘어 이어지는 기억이다. 작업을 시작할 때 읽고, 끝낼 때 완료·진행 중·막힌 것을 갱신한다.

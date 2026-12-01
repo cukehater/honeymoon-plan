@@ -24,7 +24,7 @@
       "city": "porto",
       "tz": "Europe/Lisbon",
       "title": "도루 밸리 와이너리 데이투어",
-      "note": "세계유산 계단식 포도밭. 12월엔 포도잎은 졌지만 강과 언덕 풍경이 고요하고 한산합니다. 비 예보면 아베이루·코스타 노바(줄무늬 집 마을) 반나절로 교체."
+      "note": "세계유산 계단식 포도밭. 12월엔 포도잎은 졌지만 강과 언덕 풍경이 고요하고 한산합니다. 11/29부터 환불 불가라 비가 와도 진행, 방수 겉옷 챙기기."
     },
     {
       "date": "2026-12-03",
@@ -44,21 +44,21 @@
       "date": "2026-12-05",
       "city": "barcelona",
       "tz": "Europe/Madrid",
-      "title": "구엘 공원, 그라시아, 사그라다 파밀리아",
-      "note": "시간 정해진 예약은 구엘 공원 09:30, 사그라다 14:45 두 개뿐이라 여유 있게. 일요일·공휴일에 닫는 상점 쇼핑은 오늘."
+      "title": "구엘 공원, 사그라다 파밀리아, 바르사 경기",
+      "note": "시간 정해진 예약은 구엘 공원 09:30, 사그라다 14:45, 바르사 경기 21:00 세 개. 경기 전 호텔에서 쉬며 옷 갈아입기."
     },
     {
       "date": "2026-12-06",
       "city": "barcelona",
       "tz": "Europe/Madrid",
-      "title": "몬세라트, 소년 합창단의 노래",
-      "note": "공휴일이라 시내 상점과 보케리아는 닫아요. 몬세라트는 열지만 붐비니 오전 일찍."
+      "title": "피카소, 크리스마스 마켓, 일요일 쇼핑",
+      "note": "12/6은 상점 영업 허용일이라 큰 쇼핑몰·백화점은 보통 열어요(가게마다 선택). 보케리아는 일요일 휴무. 비 예보가 있어 실내 위주. 첫째 주 일요일이라 피카소 미술관은 무료(사전 예약)."
     },
     {
       "date": "2026-12-07",
       "city": "barcelona",
       "tz": "Europe/Madrid",
-      "title": "라 페드레라, 그리고 귀국",
+      "title": "느긋한 마지막 아침, 그리고 귀국",
       "note": null
     }
   ],
@@ -76,7 +76,7 @@
     {
       "date": "2026-12-06",
       "title": "12/6(일)은 스페인 헌법기념일이자 일요일",
-      "body": "이라 바르셀로나 상점 대부분이 닫고, 보케리아 시장도 휴무입니다. 장보기·쇼핑은 토요일에 몰아두었어요. 12/7(월)은 12/8 공휴일 사이 징검다리라 현지 연휴 인파가 있을 수 있어요."
+      "body": "이지만 카탈루냐는 대체 공휴일이 없고, 크리스마스 시즌 상점 영업 허용일이라 큰 쇼핑몰·백화점은 보통 엽니다(가게마다 선택이라 영업 여부 확인). 보케리아 시장은 휴무. 12/7(월)은 12/8 공휴일 사이 징검다리라 현지 연휴 인파가 있을 수 있어요."
     }
   ],
   "itineraryItems": [
@@ -137,6 +137,17 @@
     },
     {
       "date": "2026-12-01",
+      "startTime": "08:30",
+      "title": "아침: 나타 리스보아 (Nata Lisboa)",
+      "description": "숙소 앞 플로레스 거리 291\n커피·크루아상·에그타르트로 간단한 아침\n렐루 서점까지 도보 10분",
+      "kind": "meal",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 1
+    },
+    {
+      "date": "2026-12-01",
       "startTime": "09:00",
       "title": "렐루 서점 (Livraria Lello)",
       "description": "09:00 입장 예매 완료(€31.90), 책 구매 시 입장료 차감\n숙소에서 도보 7분\n착장: 아침 8~10℃, 니트에 코트\n사진 톤: 네이비·베이지·버건디가 나무 계단과 어울림\n오전 내내 돌길 언덕 → 쿠션 좋은 운동화",
@@ -144,25 +155,14 @@
       "booking": "done",
       "bookingNote": "예약 완료",
       "isKey": false,
-      "sortOrder": 1
-    },
-    {
-      "date": "2026-12-01",
-      "startTime": "10:00",
-      "title": "클레리구스 탑",
-      "description": "서점 바로 옆\n200여 계단 위에서 붉은 지붕과 도루강 전망\n착장: 오르면 땀남 → 벗기 쉬운 겹쳐 입기\n꼭대기 바람 셈 → 목도리",
-      "kind": "activity",
-      "booking": "none",
-      "bookingNote": null,
-      "isKey": false,
       "sortOrder": 2
     },
     {
       "date": "2026-12-01",
-      "startTime": "11:00",
-      "title": "만테이가리아 에그타르트 → 알마스 성당 → 산타 카타리나 거리",
-      "description": "알마스 성당 파란 아줄레주 외벽 앞이 사진 명소\n마제스틱 카페는 공휴일 영업 여부 확인\n착장: 흰색·크림·노랑 같은 밝은 옷이 타일 앞에서 잘 받음, 편한 캐주얼",
-      "kind": "meal",
+      "startTime": "10:00",
+      "title": "클레리구스 성당 (Igreja dos Clérigos)",
+      "description": "서점 바로 옆 바로크 성당, 내부 관람 무료\n탑 전망대는 별도 유료",
+      "kind": "activity",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
@@ -170,10 +170,21 @@
     },
     {
       "date": "2026-12-01",
-      "startTime": "13:45",
-      "title": "상벤투역 아줄레주 → 포르투 대성당(Sé)",
-      "description": "상벤투역: 역사 홀 2만 장 타일 벽화(숙소 바로 옆)\n대성당 테라스에서 구시가 전망\n착장: 성당 안에서 모자 벗기, 테라스 바람 셈\n비 오면 돌바닥 미끄러움 → 고무 밑창 신발",
+      "startTime": "11:00",
+      "title": "쇼핑: 노르말 (Normal)",
+      "description": "클레리구스 성당 근처 생활용품 할인 매장\n물·간식·생활용품 사기 좋음",
       "kind": "activity",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 4
+    },
+    {
+      "date": "2026-12-01",
+      "startTime": "11:10",
+      "title": "만테이가리아 에그타르트",
+      "description": "포르투 대표 에그타르트 가게, 갓 구운 걸 바로 먹기\n계피 가루 뿌려 먹기",
+      "kind": "meal",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
@@ -181,14 +192,47 @@
     },
     {
       "date": "2026-12-01",
-      "startTime": "14:30",
-      "title": "플로레스 거리 → 히베이라 강변 → 다리 하층으로 가이아",
-      "description": "숙소 이름의 그 거리, 내리막 따라 강변까지\n동 루이스 1세 다리 아래층을 걸어 건너기\n착장: 젖은 돌길 미끄러움 → 고무 밑창 운동화 필수\n강바람 → 목도리, 우산보다 모자 달린 방수 겉옷",
-      "kind": "activity",
+      "startTime": "12:30",
+      "title": "점심: 카페 산티아구 (Café Santiago)",
+      "description": "Rua Passos Manuel 226\n프란세지냐 원조집 + 생맥주, 양 많아서 하나 나눠 먹어도 충분\n줄 서는 곳 → 일찍 갈수록 덜 기다림\n공휴일 영업 여부 확인(일요일 휴무), 바로 옆 볼량 시장은 공휴일 휴무\n착장: 실내 따뜻 → 겉옷 벗기 쉽게",
+      "kind": "meal",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
       "sortOrder": 6
+    },
+    {
+      "date": "2026-12-01",
+      "startTime": "13:00",
+      "title": "산타 카타리나 거리 구경·쇼핑 (마시모 두띠)",
+      "description": "카페 산티아구 바로 옆 보행자 쇼핑 거리, 브랜드 매장 모여 있음\n택스프리: 결제 때 여권 보여주고 서류 받기",
+      "kind": "activity",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 7
+    },
+    {
+      "date": "2026-12-01",
+      "startTime": "13:30",
+      "title": "숙소에서 휴식",
+      "description": "카페 산티아구에서 숙소까지 도보 10분\n짐 내려놓고 쉬기, 오후 강바람 대비 목도리·장갑 챙기기\n14:35 숙소 출발",
+      "kind": "rest",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 8
+    },
+    {
+      "date": "2026-12-01",
+      "startTime": "14:35",
+      "title": "숙소 → 플로레스 거리 → 히베이라 강변 → 다리 하층으로 테일러스 (도보)",
+      "description": "15:20 예약이라 14:35 출발\n플로레스 거리 내리막 따라 히베이라 강변까지 15분\n동 루이스 1세 다리 아래층 걸어 건너 가이아 5분\n강변에서 테일러스(Rua do Choupelo 250)까지 가파른 언덕 10~15분, 힘들면 볼트·우버 5분\n착장: 젖은 돌길 미끄러움 → 고무 밑창 운동화, 강바람 → 목도리",
+      "kind": "activity",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 9
     },
     {
       "date": "2026-12-01",
@@ -199,29 +243,40 @@
       "booking": "done",
       "bookingNote": "예약 완료",
       "isKey": false,
-      "sortOrder": 7
+      "sortOrder": 10
     },
     {
       "date": "2026-12-01",
       "startTime": "16:45",
-      "title": "모루 정원 일몰 → 다리 상층으로 귀환",
-      "description": "셀러에서 도보 15분\n12월 초 일몰 17시 조금 넘어서\n노을 후 다리 상층으로 구시가 귀환 → 야경 정면\n착장: 해 지면 6~8℃·언덕 바람 → 장갑, 목도리\n사진: 어두운 코트에 밝은 목도리 포인트",
+      "title": "히베이라 강변 일몰",
+      "description": "테일러스에서 내리막 따라 다리 하층 건너 히베이라 강변\n강변에서 노을과 동 루이스 1세 다리 감상, 12월 초 일몰 17시 조금 넘어서\n착장: 해 지면 6~8℃·강바람 → 장갑, 목도리",
       "kind": "activity",
       "booking": "none",
       "bookingNote": null,
       "isKey": true,
-      "sortOrder": 8
+      "sortOrder": 11
     },
     {
       "date": "2026-12-01",
       "startTime": "18:00",
       "title": "숙소에서 휴식",
-      "description": "다리 상층 끝에서 숙소까지 도보 10분 남짓\n저녁 전 젖은 신발·양말 갈아신기",
+      "description": "히베이라 강변에서 숙소까지 플로레스 거리 오르막 도보 15분\n저녁 전 젖은 신발·양말 갈아신기\n착장: 숙소에선 편한 실내복, 저녁 외출 땐 니트에 코트(밤 8℃ 안팎)",
       "kind": "rest",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
-      "sortOrder": 9
+      "sortOrder": 12
+    },
+    {
+      "date": "2026-12-01",
+      "startTime": "20:00",
+      "title": "저녁: 임파르 플로레스 (Impar Flores)",
+      "description": "숙소가 있는 플로레스 거리\n문어 리조또, 마늘 새우볶음, 새우 먹물 링귀니\n매일 12:00~24:00으로 알려짐, 공휴일 영업은 확인\n착장: 니트에 코트(밤 8℃ 안팎)",
+      "kind": "meal",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 13
     },
     {
       "date": "2026-12-02",
@@ -237,13 +292,35 @@
     {
       "date": "2026-12-02",
       "startTime": "17:00",
-      "title": "포르투 대성당에서 투어 종료, 숙소에서 휴식",
-      "description": "종료 시각은 교통 상황에 따라 변동\n대성당에서 숙소까지 도보 5분 남짓\n저녁 외출 전 마른 신발로 갈아신기",
+      "title": "포르투 대성당에서 투어 종료",
+      "description": "종료 시각은 교통 상황에 따라 변동\n대성당에서 숙소까지 도보 5분 남짓\n저녁 외출 전 마른 신발로 갈아신기\n착장: 비 맞았으면 마른 옷으로, 저녁 외출엔 니트 + 코트·목도리(밤 7℃ 안팎)",
       "kind": "rest",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
       "sortOrder": 2
+    },
+    {
+      "date": "2026-12-02",
+      "startTime": "17:15",
+      "title": "ATM 인출(스냅 잔금 €150) · 노르말 뒤꿈치 패드 → 숙소에서 휴식",
+      "description": "노보 방쿠(Novo Banco) ATM에서 €150 인출, 원화 환전(DCC) 거절\n어제 간 노르말에서 뒤꿈치 패드(protetor de calcanhar)\n끝나면 숙소에서 쉬고 18:45 메이아 나우 출발",
+      "kind": "activity",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 3
+    },
+    {
+      "date": "2026-12-02",
+      "startTime": "19:00",
+      "title": "저녁: 메이아 나우 (Meia-Nau)",
+      "description": "예약 완료, 2인\n해물밥(Arroz de Marisco) 2인분 + 뽈뽀(Polvo à Lagareiro) + 포트와인 2잔, 해물밥은 조리 20~30분 → 앉자마자 주문\nTravessa de Cedofeita 48, 숙소에서 도보 15분 → 18:45 출발\n착장: 니트에 코트(밤 8℃ 안팎)",
+      "kind": "meal",
+      "booking": "done",
+      "bookingNote": "예약 완료",
+      "isKey": false,
+      "sortOrder": 4
     },
     {
       "date": "2026-12-03",
@@ -269,9 +346,9 @@
     },
     {
       "date": "2026-12-03",
-      "startTime": "13:30",
-      "title": "숙소에서 휴식 · 스냅 준비",
-      "description": "크루즈 뒤 점심은 히베이라 근처에서 즉흥\n헤어·메이크업, 스냅 의상으로 갈아입기\n15:45 숙소 출발",
+      "startTime": "11:30",
+      "title": "가벼운 점심 · 숙소에서 스냅 준비",
+      "description": "크루즈 뒤 히베이라 근처에서 가볍게 점심\n숙소로 돌아와 헤어·메이크업, 스냅 의상으로 갈아입기\n13:40 숙소 출발 → 히베이라 광장까지 도보 약 10분(내리막 돌길)\n착장: 점심은 편한 차림, 스냅 의상은 숙소에서 갈아입고 이동 땐 코트 걸치기",
       "kind": "rest",
       "booking": "none",
       "bookingNote": null,
@@ -280,12 +357,12 @@
     },
     {
       "date": "2026-12-03",
-      "startTime": "16:00",
-      "title": "커플 스냅: 대성당 → 다리 상층 → 세하 두 필라르",
-      "description": "약 1시간 45분, 작가 예약 필요\n대성당 테라스·상벤투 골목 → 동 루이스 1세 다리 상층 → 세하 두 필라르 일몰(17:05경)과 블루아워\n다리 상층은 메트로 D선이 다니는 구간 → 촬영 위치는 작가와 미리 맞추기\n비 오면 상벤투역 같은 실내·처마 밑 위주로 줄이거나 12/1 오후·12/3 오전으로 변경\n착장: 해 지면 7℃ 안팎 → 촬영 사이사이 코트 걸치기",
+      "startTime": "14:00",
+      "title": "커플 스냅: 히베이라 광장 → 모루 정원",
+      "description": "약 1시간(14~15시 예정, 작가 최종 확정 대기)\n히베이라 광장 강변 → 동 루이스 1세 다리 → 가이아 쪽 모루 정원\n예약금 10만원 결제, 잔금 €170 현장(현금 여부 작가에게 확인)\n비 오면 같은 시간에 처마 밑·실내 위주로 줄이기\n착장: 낮 13℃ 안팎 → 촬영 사이사이 코트 걸치기, 다리 건널 땐 편한 신발\n끝나면 가이아 강변 카페에서 쉬거나 모루 정원에서 일몰(17:04경)",
       "kind": "activity",
-      "booking": "required",
-      "bookingNote": "예약",
+      "booking": "done",
+      "bookingNote": "예약 완료",
       "isKey": true,
       "sortOrder": 4
     },
@@ -293,7 +370,7 @@
       "date": "2026-12-03",
       "startTime": "18:00",
       "title": "숙소로 돌아와 짐 싸기",
-      "description": "다음 날 07:45 체크아웃\n저녁은 히베이라·가이아 강변에서 즉흥",
+      "description": "다음 날 07:45 체크아웃\n저녁은 히베이라·가이아 강변에서 즉흥\n착장: 저녁 강변 외출엔 스냅 의상 위에 코트·목도리(밤 7℃ 안팎)",
       "kind": "rest",
       "booking": "none",
       "bookingNote": null,
@@ -347,19 +424,19 @@
     {
       "date": "2026-12-04",
       "startTime": "16:30",
-      "title": "카사 바트요",
-      "description": "호텔에서 그라시아 거리 따라 도보 15분\n해 질 무렵 입장 → 옥상에서 노을\n약 1시간 30분\n착장: 옥상 바람 차니 코트, 무지갯빛 타일 앞은 단색 옷",
+      "title": "그라시아 지구 골목 산책",
+      "description": "호텔 바로 위 그라시아 지구, 예약 없이 자유롭게\n솔 광장·비르레이나 광장 같은 작은 광장과 골목 카페, 소품숍\n17:25경 해 짐 → 광장 테라스에서 커피나 베르무트 한 잔\n이동한 날이라 지치면 호텔로 일찍 돌아가도 됨\n착장: 해 지면 10℃ 안팎 → 니트에 코트, 걷기 편한 신발",
       "kind": "activity",
-      "booking": "required",
-      "bookingNote": "예약",
-      "isKey": true,
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
       "sortOrder": 5
     },
     {
       "date": "2026-12-04",
       "startTime": "18:30",
       "title": "그라시아 거리 산책",
-      "description": "카사 아마트예르, 크리스마스 조명\n호텔로 돌아와 체크인 정리\n착장: 명품 거리라 단정한 캐주얼, 밤 10℃ 안팎 → 코트",
+      "description": "카사 바트요·카사 아마트예르는 외관만, 크리스마스 조명\n호텔로 돌아와 체크인 정리\n착장: 명품 거리라 단정한 캐주얼, 밤 10℃ 안팎 → 코트",
       "kind": "activity",
       "booking": "none",
       "bookingNote": null,
@@ -370,7 +447,7 @@
       "date": "2026-12-04",
       "startTime": "22:00",
       "title": "카사 푸스터 루프탑 테라스 한 잔",
-      "description": "호텔 옥상에서 바르셀로나 야경\n겨울 운영 여부·시간은 체크인 때 프런트 확인\n착장: 밤 8℃ 안팎 → 디너 차림에 코트·목도리",
+      "description": "호텔 옥상에서 바르셀로나 야경\n겨울 운영 여부·시간은 체크인 때 프런트 확인\n착장: 밤 8℃ 안팎 → 디너 차림에 코트·목도리\n닫혀 있으면 호텔 1층 바나 그라시아 지구 바에서 한 잔",
       "kind": "activity",
       "booking": "none",
       "bookingNote": null,
@@ -383,7 +460,7 @@
       "title": "구엘 공원",
       "description": "첫 입장 시간대, 호텔에서 택시 10분\n11~15시 가장 붐빔 → 일찍\n약 1시간 30분\n착장: 아침 9~11℃·언덕 바람 → 겹쳐 입기, 흙길·경사로 → 운동화\n사진: 모자이크 벤치엔 흰색·파랑 단색",
       "kind": "activity",
-      "booking": "required",
+      "booking": "done",
       "bookingNote": "사전 예매",
       "isKey": true,
       "sortOrder": 1
@@ -423,9 +500,9 @@
     },
     {
       "date": "2026-12-05",
-      "startTime": "17:15",
+      "startTime": "17:00",
       "title": "가우디 광장 연못에서 본 사그라다",
-      "description": "관람 후 해 질 무렵\n성당 동쪽 가우디 광장 연못 건너편에서 조명 켜진 '탄생의 파사드' 반영\n착장: 해 지면 8~10℃ → 목도리·장갑",
+      "description": "관람 끝나고 바로, 30분 정도\n성당 동쪽 가우디 광장 연못 건너편에서 '탄생의 파사드' 반영\n일몰 17:20경, 조명 켜질 때까지 조금 머물러도 좋음\n착장: 해 지면 8~10℃ → 목도리·장갑",
       "kind": "activity",
       "booking": "none",
       "bookingNote": null,
@@ -434,20 +511,31 @@
     },
     {
       "date": "2026-12-05",
-      "startTime": "18:30",
-      "title": "고딕 지구: 대성당 + 산타 루시아 크리스마스 마켓",
-      "description": "택시 15분\n대성당 앞 광장, 바르셀로나에서 가장 오래된 성탄 시장\n내일 공휴일 → 쇼핑은 오늘\n소매치기 주의: 크로스백은 몸 앞, 지퍼 달린 코트 주머니\n착장: 목도리 필수",
-      "kind": "activity",
+      "startTime": "17:30",
+      "title": "택시로 호텔 → 휴식",
+      "description": "가우디 광장에서 호텔까지 택시 약 10분\n경기 전 쉬며 따뜻하게 갈아입기\n착장: 밤 야외 관중석 → 두꺼운 겉옷·목도리·장갑",
+      "kind": "transfer",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
       "sortOrder": 6
     },
     {
+      "date": "2026-12-05",
+      "startTime": "20:00",
+      "title": "FC 바르셀로나 vs 셀타 비고 (캄 노우)",
+      "description": "라리가 · 21:00 킥오프, 20:00까지 경기장 도착(보안검색 줄)\nSpotify Camp Nou, 19:30 호텔에서 택시 약 15분\n저녁은 경기장 주변(레스 코르츠)이나 경기장 매점에서 간단히\n모바일 티켓·여권 지참, 큰 가방은 반입 제한 → 크로스백만\n종료 약 23:00 → 경기 직후 택시 잡기 어려움, 메트로 L3 Palau Reial·Les Corts역에서 Diagonal 환승 또는 볼트·우버\n킥오프 시각은 바뀔 수 있으니 전날 구단 앱 확인\n착장: 야외 관중석 밤 8℃ 안팎 → 두꺼운 겉옷·목도리·장갑",
+      "kind": "activity",
+      "booking": "done",
+      "bookingNote": "사전 예매",
+      "isKey": true,
+      "sortOrder": 7
+    },
+    {
       "date": "2026-12-06",
-      "startTime": "07:30",
-      "title": "이른 아침 식사",
-      "description": "호텔 조식이 가장 간편\n몬세라트 투어 차림으로 바로 출발",
+      "startTime": "09:30",
+      "title": "느긋한 조식",
+      "description": "호텔 조식 천천히, 서두를 일 없는 날\n10:30 호텔 출발 → 메트로 L3 Diagonal → Passeig de Gràcia에서 L4 환승 → Jaume I 약 20분(비 많이 오면 택시 15분)\n착장: 비 예보 → 방수 겉옷·접이식 우산, 젖어도 되는 신발",
       "kind": "meal",
       "booking": "none",
       "bookingNote": null,
@@ -456,20 +544,20 @@
     },
     {
       "date": "2026-12-06",
-      "startTime": "08:30",
-      "title": "몬세라트 오전 투어",
-      "description": "12:00 소년 합창단 공연 전 도착하는 오전 투어\n후보: 마이리얼트립 NomadBenz 몬세라트 오전(한국어, 4.9)\n검은 성모상 앞 줄 긺\n착장: 해발 약 720m, 0~8℃·바람 셈 → 경량패딩 + 두꺼운 겉옷, 목도리, 장갑, 귀 덮는 모자\n돌길·계단 많음 → 운동화, 바실리카 안에서 모자 벗기",
+      "startTime": "11:00",
+      "title": "피카소 미술관 (Museu Picasso)",
+      "description": "첫째 주 일요일이라 무료, 온라인 사전 예약 필수(공식 사이트, 시간대 지정)\n10:00~19:00(공휴일 운영은 예약 때 확인), 관람 약 1시간 30분\n청년 피카소 습작과 '시녀들' 연작 위주로 보기\n끝나면 보른 골목과 산타 마리아 델 마르 성당(비 피하기 좋음)\n점심은 보른에서 즉흥, 일요일이라 문 연 곳 확인\n착장: 실내라 겉옷 벗기 쉽게 겹쳐 입기, 젖은 우산은 입구 보관",
       "kind": "activity",
       "booking": "required",
-      "bookingNote": "사전 예매",
+      "bookingNote": "무료 예약",
       "isKey": true,
       "sortOrder": 2
     },
     {
       "date": "2026-12-06",
-      "startTime": "12:00",
-      "title": "에스콜라니아 소년 합창단 (Salve·Virolai)",
-      "description": "바실리카, 일요일·공휴일 12:00\n20분 전 입장해 자리 잡기\n시각은 수도원 사이트에서 재확인\n착장: 전례 공간 → 모자 벗고 조용히, 실내도 추움",
+      "startTime": "14:30",
+      "title": "고딕 지구: 대성당 + 산타 루시아 크리스마스 마켓",
+      "description": "보른에서 도보 10분\n대성당 앞 광장, 바르셀로나에서 가장 오래된 성탄 시장\n작년 기준 매일 10:00~21:00(2026 일정은 공식 발표 전)\n소매치기 주의: 크로스백은 몸 앞, 지퍼 달린 코트 주머니\n착장: 비 예보 → 방수 겉옷·우산, 목도리",
       "kind": "activity",
       "booking": "none",
       "bookingNote": null,
@@ -478,10 +566,10 @@
     },
     {
       "date": "2026-12-06",
-      "startTime": "14:30",
-      "title": "바르셀로나 복귀, 호텔에서 휴식",
-      "description": "투어 종료 시각에 따라 늦은 점심\n저녁 전 따뜻하게 갈아입기",
-      "kind": "rest",
+      "startTime": "16:00",
+      "title": "엘 코르테 잉글레스 · 그라시아 거리 쇼핑",
+      "description": "대성당에서 도보 10분, 카탈루냐 광장 엘 코르테 잉글레스(백화점)부터 그라시아 거리 따라 올라가기\n12/6은 상점 영업 허용일이지만 가게마다 선택 → 영업 여부 확인\n대안: 마레마그눔(항구 쇼핑몰, 일요일에도 여는 편)\n착장: 비 오면 실내 위주, 쇼핑백 들 손 비워두기",
+      "kind": "activity",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
@@ -489,10 +577,10 @@
     },
     {
       "date": "2026-12-06",
-      "startTime": "16:45",
-      "title": "바르셀로네타 해변 일몰 산책",
-      "description": "호텔에서 택시 약 20분\n일몰 17:23경\n공휴일이라 상점은 닫아도 해변 산책로는 열려 있음\n착장: 바닷바람 → 코트·목도리",
-      "kind": "activity",
+      "startTime": "18:00",
+      "title": "택시로 호텔 → 휴식",
+      "description": "쇼핑 끝난 곳에서 호텔까지 택시 약 10분(프리나우·우버)\n저녁 전 호텔에서 쉬며 갈아입기\n착장: 마지막 밤 저녁용 스마트 캐주얼로 갈아입기, 밤 9℃ 안팎 → 코트",
+      "kind": "transfer",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
@@ -512,8 +600,8 @@
     {
       "date": "2026-12-07",
       "startTime": "09:30",
-      "title": "체크아웃 후 짐 맡기기",
-      "description": "착장: 오후 장거리 비행 → 편하면서 사진에 남을 깔끔한 캐주얼",
+      "title": "느긋한 조식 · 체크아웃 후 짐 맡기기",
+      "description": "서두르지 않는 마지막 아침, 호텔 조식 천천히\n체크아웃 후 프런트에 짐 맡기기\n보케리아 가는 길에 그라시아 거리의 카사 밀라·카사 바트요 외관 구경\n착장: 오후 장거리 비행 → 편하면서 사진에 남을 깔끔한 캐주얼",
       "kind": "transfer",
       "booking": "none",
       "bookingNote": null,
@@ -522,25 +610,14 @@
     },
     {
       "date": "2026-12-07",
-      "startTime": "10:00",
-      "title": "카사 밀라 (라 페드레라)",
-      "description": "호텔에서 도보 8분\n굴뚝 조각이 늘어선 물결 모양 옥상\n약 1시간 15분\n착장: 옥상 바람 → 코트, 사진엔 단색 옷",
-      "kind": "activity",
-      "booking": "required",
-      "bookingNote": "예매",
-      "isKey": true,
-      "sortOrder": 2
-    },
-    {
-      "date": "2026-12-07",
       "startTime": "11:30",
       "title": "보케리아 시장 → 람블라스 일부",
-      "description": "그라시아 거리 따라 내려가 메트로 L3 리세우역 근처\n월요일이라 시장 영업\n람블라스 소매치기 주의 → 가방은 몸 앞, 겉옷 주머니에 휴대폰 X\n포트와인 등 액체류 기념품은 위탁 수하물에\n월요일은 생선 점포·일부 바가 쉼 → 구경 위주, 점심은 즉흥",
+      "description": "그라시아 거리 따라 내려가 메트로 L3 리세우역 근처\n월요일이라 시장 영업\n람블라스 소매치기 주의 → 가방은 몸 앞, 겉옷 주머니에 휴대폰 X\n포트와인 등 액체류 기념품은 위탁 수하물에\n월요일은 생선 점포·일부 바가 쉼 → 구경 위주, 점심은 즉흥\n착장: 낮 13~15℃ → 니트에 가벼운 코트, 지퍼 달린 가방은 몸 앞, 저녁 귀국편 생각해 편한 바지·운동화",
       "kind": "activity",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
-      "sortOrder": 3
+      "sortOrder": 2
     },
     {
       "date": "2026-12-07",
@@ -551,18 +628,18 @@
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
-      "sortOrder": 5
+      "sortOrder": 3
     },
     {
       "date": "2026-12-07",
       "startTime": "17:55",
       "title": "바르셀로나 → 파리 · AF1549",
-      "description": "19:55 2G 터미널 도착\n내리자마자 환승 표지(Correspondance) 따라 2E 터미널로\n착장: 65분 환승 → 뛸 수 있게 운동화, 겉옷은 들기 쉽게",
+      "description": "19:55 2G 터미널 도착\n내리자마자 환승 표지(Correspondance) 따라 2E 터미널로\n착장: 65분 환승 → 뛸 수 있게 운동화, 겉옷은 들기 쉽게\n실제 여유 10~20분: 바르셀로나 카운터에서 두 구간 탑승권 모두 받기, 앞열 통로 좌석, 기내 짐 최소\n놓치면 지연 증빙 챙기기(보험 청구용)",
       "kind": "flight",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
-      "sortOrder": 6
+      "sortOrder": 4
     },
     {
       "date": "2026-12-07",
@@ -573,7 +650,7 @@
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
-      "sortOrder": 7
+      "sortOrder": 5
     }
   ],
   "checklistGroups": [
@@ -586,7 +663,7 @@
           "title": "인천 → 파리 → 포르투 (AF5093, AF1516)",
           "detail": "사전 구매 불가, 공항 체크인 카운터에서 현장 결제. 인천공항 카운터에 여유 있게 도착하기.",
           "dueNote": null,
-          "checked": false,
+          "checked": true,
           "sortOrder": 1
         },
         {
@@ -619,7 +696,7 @@
         },
         {
           "title": "도시 관광세 현장 결제 준비",
-          "detail": "포르투(숙소)와 바르셀로나(호텔) 모두 1인 1박 단위 관광세를 현장에서 따로 걷습니다.",
+          "detail": "포르투(숙소)와 바르셀로나(호텔) 모두 1인 1박 단위 관광세를 현장에서 따로 걷습니다. 포르투는 에어비앤비가 이미 걷었을 수 있으니 영수증 확인.",
           "dueNote": null,
           "checked": false,
           "sortOrder": 4
@@ -653,17 +730,10 @@
           "sortOrder": 3
         },
         {
-          "title": "카사 바트요 · 12/4 16:30",
-          "detail": null,
-          "dueNote": null,
-          "checked": false,
-          "sortOrder": 4
-        },
-        {
           "title": "구엘 공원 · 12/5 09:30",
           "detail": null,
           "dueNote": null,
-          "checked": false,
+          "checked": true,
           "sortOrder": 5
         },
         {
@@ -674,25 +744,25 @@
           "sortOrder": 6
         },
         {
-          "title": "몬세라트 오전 투어 · 12/6",
-          "detail": "12:00 합창 전에 도착하는 투어로. 후보: 마이리얼트립 NomadBenz 몬세라트 오전(한국어, 4.9/후기 164) 또는 Tripadvisor Half-Day Montserrat, Tapas & Wine(영어, 4.9/후기 5,543).",
+          "title": "피카소 미술관 · 12/6 11:00",
+          "detail": "첫째 주 일요일 무료, 공식 사이트 사전 예약 필수(무료 예약은 며칠 전 오픈, 빨리 마감). QR을 두 사람 휴대폰에 저장.",
           "dueNote": null,
           "checked": false,
           "sortOrder": 7
         },
         {
-          "title": "카사 밀라 · 12/7 10:00",
-          "detail": null,
+          "title": "스냅 작가 · 12/3 14:00",
+          "detail": "예약금 10만원 결제, 잔금 €170 현장. 잔금 현금 여부와 헤어·메이크업 담당 확인.",
           "dueNote": null,
-          "checked": false,
-          "sortOrder": 8
+          "checked": true,
+          "sortOrder": 9
         },
         {
-          "title": "스냅 작가 · 12/3 16:00",
-          "detail": "1~2시간, 포르투 일몰. 비 오면 12/1 오후나 12/3 오전으로 무료 변경하는 조건 넣기. 헤어·메이크업 담당과 잔금 현금 여부도 확인.",
+          "title": "바르사 vs 셀타 비고 · 12/5 21:00",
+          "detail": null,
           "dueNote": null,
-          "checked": false,
-          "sortOrder": 9
+          "checked": true,
+          "sortOrder": 10
         }
       ]
     },
@@ -759,7 +829,7 @@
         },
         {
           "title": "디너용 옷 한 벌",
-          "detail": "더 예트먼 같은 파인다이닝용 스마트 캐주얼.",
+          "detail": "마지막 밤 디너용 스마트 캐주얼.",
           "dueNote": null,
           "checked": false,
           "sortOrder": 4
@@ -861,13 +931,6 @@
           "dueNote": null,
           "checked": false,
           "sortOrder": 4
-        },
-        {
-          "title": "멀티탭",
-          "detail": null,
-          "dueNote": null,
-          "checked": false,
-          "sortOrder": 5
         },
         {
           "title": "넷플릭스 다운로드",
@@ -1121,7 +1184,29 @@
       "address": "Pilares da Ponte Pênsil, Porto, Portugal",
       "phone": null,
       "detail": "08:20 집합 · 17:00 포르투 대성당 해산 · 12/1 그룹 톡으로 장소 확정 · 미니버스로 바뀌면 08:00 볼사 궁전 집합",
-      "url": "https://www.myrealtrip.com/offers/3519726"
+      "url": "https://www.myrealtrip.com/reservations/list"
+    },
+    {
+      "kind": "activity",
+      "title": "커플 스냅 (포르투)",
+      "refCode": null,
+      "startsAt": "2026-12-03T14:00:00+00:00",
+      "endsAt": "2026-12-03T15:00:00+00:00",
+      "address": "Praça da Ribeira, 4050-513 Porto, Portugal",
+      "phone": null,
+      "detail": "히베이라 광장 → 모루 정원 · 약 1시간(14~15시 예정, 확정 대기) · 예약금 100,000원 결제 · 잔금 €170 현장",
+      "url": null
+    },
+    {
+      "kind": "activity",
+      "title": "구엘 공원 (Park Güell)",
+      "refCode": "ZBIH3109",
+      "startsAt": "2026-12-05T09:30:00+01:00",
+      "endsAt": null,
+      "address": "Carrer d'Olot, 08024 Barcelona, Spain",
+      "phone": null,
+      "detail": "성인 2 · €36 · 메일 티켓 제시(인쇄 불필요) · 실명 티켓이라 여권 지참 · 10:00까지 입장(30분 유예), 재입장 불가",
+      "url": "https://parkguell.barcelona/"
     },
     {
       "kind": "activity",
@@ -1133,6 +1218,28 @@
       "phone": null,
       "detail": "공식 앱에서 티켓 받기 · 여권 필수",
       "url": "https://sagradafamilia.org/"
+    },
+    {
+      "kind": "activity",
+      "title": "FC 바르셀로나 vs 셀타 비고 (라리가)",
+      "refCode": null,
+      "startsAt": "2026-12-05T21:00:00+01:00",
+      "endsAt": null,
+      "address": "C/ d'Arístides Maillol, 12, 08028 Barcelona, Spain",
+      "phone": null,
+      "detail": "Spotify Camp Nou · 349,373원 결제 · 20:00까지 도착 · 티켓·여권 지참",
+      "url": "https://www.fcbarcelona.com/en/tickets"
+    },
+    {
+      "kind": "activity",
+      "title": "메이아 나우 (Meia-Nau) 저녁",
+      "refCode": null,
+      "startsAt": "2026-12-02T19:00:00+00:00",
+      "endsAt": null,
+      "address": "Travessa de Cedofeita 48, Porto, Portugal",
+      "phone": "+351 937 080 800",
+      "detail": "2인 · 19:00 · 실내(Comedor) 권장",
+      "url": null
     }
   ],
   "budgetItems": [
@@ -1151,7 +1258,7 @@
       "status": "estimated",
       "currency": "EUR",
       "amountMinor": 35000,
-      "note": "2인 · 장거리 왕복+부엘링, 사전 구매 기준 대략치",
+      "note": "2인 · 장거리 왕복은 카운터 현장 결제, 부엘링 포함 대략치 · 인천→포르투 €125 결제",
       "sortOrder": 2
     },
     {
@@ -1183,30 +1290,12 @@
     },
     {
       "category": "food",
-      "title": "더 예트먼 허니문 디너",
-      "status": "estimated",
-      "currency": "EUR",
-      "amountMinor": 55000,
-      "note": "테이스팅 코스+와인 페어링 2인",
-      "sortOrder": 6
-    },
-    {
-      "category": "food",
-      "title": "세트 포르테스 파에야",
-      "status": "estimated",
-      "currency": "EUR",
-      "amountMinor": 9000,
-      "note": null,
-      "sortOrder": 7
-    },
-    {
-      "category": "food",
       "title": "포르투 그 밖의 식사·카페",
       "status": "estimated",
       "currency": "EUR",
       "amountMinor": 22000,
       "note": "3일, 도루 투어 점심 제외",
-      "sortOrder": 8
+      "sortOrder": 6
     },
     {
       "category": "food",
@@ -1215,7 +1304,7 @@
       "currency": "EUR",
       "amountMinor": 39000,
       "note": "4일, 마지막 밤 디너 포함",
-      "sortOrder": 9
+      "sortOrder": 7
     },
     {
       "category": "tour",
@@ -1224,16 +1313,16 @@
       "currency": "EUR",
       "amountMinor": 5200,
       "note": null,
-      "sortOrder": 10
+      "sortOrder": 8
     },
     {
       "category": "tour",
       "title": "도루 밸리 데이투어",
-      "status": "estimated",
-      "currency": "EUR",
-      "amountMinor": 22000,
+      "status": "paid",
+      "currency": "KRW",
+      "amountMinor": 395000,
       "note": null,
-      "sortOrder": 11
+      "sortOrder": 9
     },
     {
       "category": "tour",
@@ -1242,42 +1331,60 @@
       "currency": "KRW",
       "amountMinor": 74525,
       "note": null,
-      "sortOrder": 12
+      "sortOrder": 10
     },
     {
       "category": "tour",
-      "title": "렐루 서점·클레리구스 탑",
-      "status": "estimated",
+      "title": "렐루 서점",
+      "status": "paid",
       "currency": "EUR",
-      "amountMinor": 4000,
+      "amountMinor": 3190,
       "note": null,
-      "sortOrder": 13
+      "sortOrder": 11
     },
     {
       "category": "tour",
-      "title": "6개 다리 크루즈·1번 트램",
+      "title": "6개 다리 크루즈",
       "status": "estimated",
       "currency": "EUR",
       "amountMinor": 4800,
       "note": null,
+      "sortOrder": 12
+    },
+    {
+      "category": "tour",
+      "title": "구엘 공원",
+      "status": "paid",
+      "currency": "EUR",
+      "amountMinor": 3600,
+      "note": "1인 €18",
+      "sortOrder": 13
+    },
+    {
+      "category": "tour",
+      "title": "도루 투어 현장 시음·점심",
+      "status": "paid",
+      "currency": "EUR",
+      "amountMinor": 13000,
+      "note": "1인 €65 현금",
       "sortOrder": 14
     },
     {
       "category": "tour",
-      "title": "카사 바트요·카사 밀라",
-      "status": "estimated",
-      "currency": "EUR",
-      "amountMinor": 15000,
+      "title": "커플 스냅 예약금",
+      "status": "paid",
+      "currency": "KRW",
+      "amountMinor": 100000,
       "note": null,
       "sortOrder": 15
     },
     {
       "category": "tour",
-      "title": "구엘 공원·산 파우",
+      "title": "커플 스냅 잔금",
       "status": "estimated",
       "currency": "EUR",
-      "amountMinor": 7200,
-      "note": "각 1인 €18",
+      "amountMinor": 17000,
+      "note": "현장 결제",
       "sortOrder": 16
     },
     {
@@ -1301,9 +1408,9 @@
     {
       "category": "etc",
       "title": "여행자 보험 (2인)",
-      "status": "estimated",
+      "status": "paid",
       "currency": "KRW",
-      "amountMinor": 100000,
+      "amountMinor": 13970,
       "note": null,
       "sortOrder": 19
     },
@@ -1324,6 +1431,15 @@
       "amountMinor": 30000,
       "note": "포트와인 등",
       "sortOrder": 21
+    },
+    {
+      "category": "tour",
+      "title": "FC 바르셀로나 vs 셀타 비고 경기",
+      "status": "paid",
+      "currency": "KRW",
+      "amountMinor": 349373,
+      "note": null,
+      "sortOrder": 22
     }
   ]
 }
