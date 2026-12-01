@@ -27,10 +27,7 @@ const ExpenseRow = ({ e }: { e: ExpenseRowItemType }) => (
       <IconTile icon={CATEGORY_ICON[e.category]} tone={CATEGORY_TONE[e.category]} />
       <span className="flex min-w-0 flex-1 flex-col">
         <span className="truncate text-[15px] font-semibold">{e.title}</span>
-        <span className="truncate text-[13px] text-muted">
-          {e.method === 'card' ? '카드' : '현금'}
-          {e.memo && ` · ${e.memo}`}
-        </span>
+        {e.memo && <span className="truncate text-[13px] text-muted">{e.memo}</span>}
       </span>
       <span className="mono flex shrink-0 flex-col items-end">
         <span className="text-[15px] font-bold">{formatKrw(e.amountKrw)}</span>
@@ -45,10 +42,17 @@ const ExpenseRow = ({ e }: { e: ExpenseRowItemType }) => (
 export const ExpensesPage = async () => {
   await getSession()
   const expenses = await db.query.expense.findMany({
-    orderBy: (e, { desc }) => [desc(e.spentOn), desc(e.createdAt)],
+    orderBy: (e, { asc }) => [asc(e.spentOn), asc(e.createdAt)],
+    with: { itineraryItem: { columns: { date: true, startTime: true, sortOrder: true } } },
   })
+  // 같은 날 일정에 연결된 지출은 일정 시각 순, 나머지는 그 뒤에 입력 순
+  const timelineKey = ({ itineraryItem: i, spentOn }: (typeof expenses)[number]) =>
+    i?.date === spentOn ? `${i.startTime}#${String(i.sortOrder).padStart(4, '0')}` : '99:99'
+  expenses.sort(
+    (a, b) => a.spentOn.localeCompare(b.spentOn) || timelineKey(a).localeCompare(timelineKey(b)),
+  )
   const s = summarizeExpenses(expenses)
-  const dates = Object.keys(s.byDate).sort().reverse()
+  const dates = Object.keys(s.byDate).sort()
   const prepaid = expenses.filter((e) => e.prepaid)
 
   return (
