@@ -46,6 +46,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - 일정 설명은 `docs/itinerary-description-rules.md`를 따른다.
 - 빈 시간 일정 추천 우선순위: 1) 현재 위치에서 가까운 곳 2) `docs/todo-skipped.md` 항목 3) 자유 추천. 가까운 곳 중에서는 `docs/todo-skipped.md` 항목을 먼저 제안한다.
 - `docs/todo-skipped.md` 항목이 일정에 확정되면(일정 추가 또는 방문) 그 항목을 문서에서 지운다.
+- 식당 추천(사용자가 위치·시각을 줄 때)은 `docs/restaurants.md` 목록에서만 고른다. 그 시각 현지 기준으로 영업 중이고 도착 후 1시간 이상 영업하는 곳 중, 문서 좌표로 계산한 현재 위치와의 거리가 가까운 순으로 추천한다. 영업시간 미확인·일요일·공휴일이면 함께 알린다.
+- 목록의 식당을 다녀온 것이 확인되면(지출 기록, 방문한 일정, 사용자 언급) `docs/restaurants.md`에서 바로 지운다.
 - 새 지출은 일정·지출·예약 탭에 함께 반영한다(시드와 DB 모두).
   - 시각이나 장소를 모르면 추측하지 않고 사용자에게 먼저 묻는다.
   - 지출 탭: `expense` 행을 추가하고 `itineraryItemId`로 일정에 연결한다.

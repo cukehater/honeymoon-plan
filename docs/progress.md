@@ -84,3 +84,9 @@
 
 - e2e 전수검사(2026-11-25)에서 확인 필요 1건: 없는 지출·날짜 경로가 not-found 화면이지만 HTTP 200을 반환함. 2026-11-27 확인: `cacheComponents` 사용 시 요청 시점 DB 조회 후 `notFound()`는 셸 전송 뒤라 200 유지가 Next.js 16 동작(`node_modules/next/dist/docs/01-app/03-api-reference/03-file-conventions/loading.md` Status codes). `noindex`는 자동 삽입. 고치려면 proxy에서 DB 조회 후 404 또는 cacheComponents 해제 필요 → 보류.
 - 지출 추가 도시 기본값이 일정 항목이 아니라 그날 도시를 따름(11/30 CDG 환승도 포르투). 항목별 도시 정보가 없어 보류.
+- 2026-12-02 일정 설명 섹션화: 안내(머리줄 없음) → `[예약]`·`[팁]`·`[착장]`·`[준비물]` 형식을 `docs/itinerary-description-rules.md`에 규칙으로 등록. `src/shared/ui/bullet-list`에 `toSections`(+테스트)·`SectionList` 추가, 일정 타임라인은 섹션별 제목+점 목록, 홈 '지금' 카드는 첫 섹션(보통 안내)만. 일정 52개 설명을 형식대로 재작성(사실 유지, 렐루·테일러스·도루 결제 금액, 스냅 예약금 금액 문구 제거, 현장에서 낼 금액(도루 €65·스냅 잔금 €170)은 사전 정보라 유지). `seed-data.json` 수정, Neon DB `itinerary_item.description` 49행 일회성 UPDATE(나머지 3행은 내용 동일), 시드와 대조 일치.
+- 2026-12-02 dev 서버를 테일스케일 IP(`http://100.64.18.100:3030`)로 접속할 수 있게 `next.config.ts` `allowedDevOrigins`에 `100.64.18.100` 추가(LAN과 같은 cross-origin 청크 차단 방지). 브라우저로 `/login` 접속, 콘솔 에러 0.
+- 2026-12-02 일정 설명에서 이동 정보 제거(사용자 요청): `[이동]` 섹션 28개 삭제, 섹션 목록·규칙 문서에서 이동 제외하고 '넣지 않는 것'에 추가. 항공 도착 시각·환승 터미널·투어 집합 장소는 일정 내용이라 유지. 시드·Neon DB 반영.
+- 2026-12-02 메이아 나우 예약자명 Marco Kim: 일정 설명 [예약](itinerary_item 15)·예약 탭 detail(booking 16)에 추가. 시드·Neon DB 반영.
+- 2026-12-02 사용자 맛집 목록을 `docs/restaurants.md`로 정리: 포르투 8곳(다녀온 Manteigaria·Cafe Santiago·Impar Flores 제외, 메이아 나우는 예약됨 표시)·바르셀로나 12곳에 주소·OSM 좌표·영업시간·휴무·출처 신뢰도, 숙소·주요 지점 기준 거리표. Pimienta Rosa·Perromedio는 그라나다 식당으로 확인돼 추천 제외. 추천 규칙(영업 중·거리순, 다녀온 곳 즉시 삭제)을 AGENTS.md 데이터 규칙·문서 머리말·메모리에 등록. 영업시간은 리스팅 기준이라 공휴일 변동 미확인.
+- 2026-12-02 12/2 ATM·노르말 일정을 메이아 나우 가는 길로: 17:15 → 18:15, 제목 '메이아 나우 가는 길: ATM 인출(스냅 잔금 €150) · 노르말 뒤꿈치 패드', 설명의 숙소 휴식 문구 교체(itinerary_item 66). 시드·Neon DB 반영.
