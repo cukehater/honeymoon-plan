@@ -8,4 +8,4 @@ export type {
   ItineraryItemType,
   TripDayType,
 } from './schema'
-export { checklistItem, expense, itineraryItem, tripDay } from './schema'
+export { checklistItem, expense, itineraryItem } from './schema'

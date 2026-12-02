@@ -1,1 +1,1 @@
-export { type FormStateType, useSafeAction } from './use-safe-action'
+export { useSafeAction } from './use-safe-action'

@@ -82,3 +82,5 @@
 - 2026-12-02 지출 설명(memo)에서 결제수단 문구 제거: expense 6 '현장 현금 €130 별도' → '현장 €130 별도'(Neon DB UPDATE). 앞으로 지출 memo·제목에 카드·현금 등 결제수단을 적지 않음(`method` 컬럼에만).
 - 2026-12-02 경비 탭 지출 내역을 날짜 오름차순으로(같은 날은 입력 순): `expenses-page.tsx` orderBy asc, 날짜 그룹 `.reverse()` 제거. 사전 결제 카드도 같은 순서. `pnpm check` 통과, `/expenses` 브라우저 확인(11/30 → 12/5, 에러 0).
 - 2026-12-02 경비 탭 날짜별 지출을 타임라인 순으로: 같은 날 일정에 연결된 지출은 일정 `startTime`·`sortOrder` 순, 연결 안 됐거나 다른 날 일정에 연결된 지출(예: 12/1 ATM 수수료 → 12/2 도루)은 그 뒤 입력 순. 목록 행 부제의 결제수단(카드·현금) 표시 제거, memo만 표시. `pnpm check` 통과, `/expenses` 브라우저 확인(에러 0).
+- 2026-12-02 지출 memo에서 예약번호 제거(Neon DB UPDATE, expense 4·5·7·10·11·12·15). 예약번호는 예약 탭(`booking.refCode`)에만 둠.
+- 2026-12-02 일정 탭의 등록·수정 기능 제거(사용자가 직접 편집하지 않음): `src/pages/itinerary/api/actions.ts`(updateItineraryItem·setItineraryItemHidden·createItineraryItem), `ui/item-editor.tsx`(항목 편집·일정 추가 폼·숨김 버튼) 삭제, 하루 화면의 "숨긴 항목" 카드 제거(숨긴 항목은 계속 안 보임). 이로 인해 안 쓰이게 된 export(`tripDay` db 재수출, `secondaryButton`, `FormStateType` 재수출) 정리. 일정 데이터는 시드·DB로만 관리. `pnpm check` 통과, `/itinerary`·`/itinerary/2026-12-01` 브라우저 확인(폼 0, 에러 0).

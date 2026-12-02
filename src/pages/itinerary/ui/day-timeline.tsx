@@ -6,8 +6,6 @@ import type { DayAlertType, ItineraryItemType, TripDayType } from '@/shared/db'
 import { BulletList } from '@/shared/ui/bullet-list'
 import { Badge } from '@/shared/ui/primitives'
 
-import { ItemEditor } from './item-editor'
-
 export const DayAlerts = ({ alerts }: { alerts: DayAlertType[] }) => {
   if (alerts.length === 0) return null
   return (
@@ -29,11 +27,11 @@ export const DayAlerts = ({ alerts }: { alerts: DayAlertType[] }) => {
   )
 }
 
-// 하루 일정 항목의 아이콘 버튼(지도·지출·편집)
+// 하루 일정 항목의 아이콘 버튼(지도·지출)
 const iconAction =
   'press inline-flex size-11 items-center justify-center rounded-full bg-surface-2 text-fg no-underline'
 
-// 하루 일정 타임라인. 항목마다 지도·지출 버튼, 항목을 누르면 시각·메모 편집.
+// 하루 일정 타임라인. 항목마다 지도·지출 버튼.
 export const DayTimeline = ({ day }: { day: TripDayType & { items: ItineraryItemType[] } }) => {
   return (
     <section className="rounded-[var(--radius-card)] bg-surface p-5">
@@ -87,10 +85,7 @@ export const DayTimeline = ({ day }: { day: TripDayType & { items: ItineraryItem
                     </Link>
                   </span>
                 </div>
-                {/* 항목을 누르면 시각·메모 편집이 펼쳐진다 */}
-                <ItemEditor item={item}>
-                  <ItemText item={item} />
-                </ItemEditor>
+                <ItemText item={item} />
               </div>
             </li>
           )

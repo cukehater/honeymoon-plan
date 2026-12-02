@@ -10,7 +10,6 @@ import { Card } from '@/shared/ui/primitives'
 
 import { DateNav } from './date-nav'
 import { DayAlerts, DayTimeline } from './day-timeline'
-import { AddItemForm, HideButton } from './item-editor'
 
 // 일정 탭의 하루 화면. /itinerary(오늘·첫날)와 /itinerary/[date]가 함께 쓴다.
 export const DayView = async ({ date }: { date: string }) => {
@@ -35,7 +34,6 @@ export const DayView = async ({ date }: { date: string }) => {
   if (!day) notFound()
   const index = days.findIndex((d) => d.date === date)
   const today = currentTripDay(days, new Date())?.date ?? null
-  const hidden = day.items.filter((i) => i.hidden)
   const navDays = days.map((d) => {
     const [mmdd = '', weekday = ''] = formatDate(d.date).split(' ')
     return {
@@ -68,26 +66,6 @@ export const DayView = async ({ date }: { date: string }) => {
 
       <DayAlerts alerts={[...tripAlerts, ...day.alerts]} />
       <DayTimeline day={{ ...day, items: day.items.filter((i) => !i.hidden) }} />
-      <AddItemForm date={day.date} />
-      {hidden.length > 0 && (
-        <Card>
-          <h2 className="mb-2 text-[17px]">숨긴 항목</h2>
-          <ul className="flex flex-col">
-            {hidden.map((i) => (
-              <li
-                key={i.id}
-                className="flex flex-wrap items-center justify-between gap-2 border-t border-line py-2 first:border-t-0"
-              >
-                <span className="text-[14px] text-muted">
-                  <span className="mono mr-2">{i.startTime}</span>
-                  {i.title}
-                </span>
-                <HideButton hidden={false} id={i.id} label="다시 보이기" />
-              </li>
-            ))}
-          </ul>
-        </Card>
-      )}
     </>
   )
 }

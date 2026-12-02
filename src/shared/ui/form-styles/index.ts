@@ -1,1 +1,1 @@
-export { field, input, primaryButton, secondaryButton } from './form-styles'
+export { field, input, primaryButton } from './form-styles'
