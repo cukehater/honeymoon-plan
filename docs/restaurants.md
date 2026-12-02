@@ -16,7 +16,7 @@
 
 다녀온 곳(목록에서 삭제): Manteigaria, Cafe Santiago, Impar Flores.
 
-### Meia-Nau Porto — 12/2 19:00 예약됨, 추천 안 함
+### Meia-Nau Porto — 12/2 예약 취소(방문 안 함)
 
 - 주소: Travessa de Cedofeita 48 · 좌표 41.14979, -8.61542
 - 영업: 화~일 12:00–15:00, 19:00–22:00, 월 휴무(Time Out, 중간)

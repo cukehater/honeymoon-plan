@@ -30,7 +30,7 @@
       "date": "2026-12-03",
       "city": "porto",
       "tz": "Europe/Lisbon",
-      "title": "도루강 크루즈, 해 질 녘 커플 스냅",
+      "title": "느긋한 아침과 커플 스냅",
       "note": null
     },
     {
@@ -312,21 +312,10 @@
       "sortOrder": 3
     },
     {
-      "date": "2026-12-02",
-      "startTime": "19:00",
-      "title": "저녁: 메이아 나우 (Meia-Nau)",
-      "description": "해물밥(Arroz de Marisco) 2인분 + 뽈뽀(Polvo à Lagareiro) + 포트와인 2잔\n[예약]\n예약 완료, 2인, 예약자명 Marco Kim\n[팁]\n해물밥은 조리 20~30분 → 앉자마자 주문\n[착장]\n니트에 코트(밤 8℃ 안팎)",
-      "kind": "meal",
-      "booking": "done",
-      "bookingNote": "예약 완료",
-      "isKey": false,
-      "sortOrder": 4
-    },
-    {
       "date": "2026-12-03",
       "startTime": "09:30",
-      "title": "느긋한 브런치",
-      "description": "전날 투어 피로 → 늦게 시작\n[착장]\n니트에 청바지 같은 편한 캐주얼",
+      "title": "브런치: 마제스틱 카페 (Majestic Café)",
+      "description": "1921년 문을 연 산타 카타리나 거리의 벨에포크 카페, 거울·샹들리에·목조 장식\n월~토 09:00–23:00(일 휴무)\n[팁]\n유명해서 줄 설 수 있음 → 길면 볼량 시장에서 먹고 여기선 커피만\n관광지 가격이라 비싼 편\n[착장]\n니트에 청바지 같은 편한 캐주얼",
       "kind": "meal",
       "booking": "none",
       "bookingNote": null,
@@ -335,9 +324,9 @@
     },
     {
       "date": "2026-12-03",
-      "startTime": "10:30",
-      "title": "6개 다리 크루즈 (약 50분)",
-      "description": "전통 라벨루 배로 다리 6개 통과\n[팁]\n사진: 밝은 색 목도리가 잘 보임\n[착장]\n강 위 체감 3~4℃ 더 낮음 → 패딩·두꺼운 코트, 목도리, 장갑",
+      "startTime": "10:20",
+      "title": "알마스 성당 (Capela das Almas)",
+      "description": "외벽을 덮은 파란 아줄레주 약 1만 6천 장\n매일 07:30–18:00, 입장 무료\n[팁]\n사진: 길 건너편에서 외벽 전체가 들어오게\n미사 중엔 내부 관람 자제",
       "kind": "activity",
       "booking": "none",
       "bookingNote": null,
@@ -346,14 +335,36 @@
     },
     {
       "date": "2026-12-03",
-      "startTime": "11:30",
-      "title": "가벼운 점심 · 숙소에서 스냅 준비",
-      "description": "크루즈 뒤 히베이라 근처에서 가볍게 점심\n숙소로 돌아와 헤어·메이크업, 스냅 의상으로 갈아입기\n[착장]\n점심은 편한 차림, 스냅 의상은 숙소에서 갈아입고 이동 땐 코트 걸치기",
-      "kind": "rest",
+      "startTime": "10:40",
+      "title": "볼량 시장 (Mercado do Bolhão)",
+      "description": "포르투 대표 전통 시장\n목요일 시장 08:00–19:00, 식당 08:00–24:00(일요일·공휴일 휴무)\n비파냐, 해산물 꼬치, 잔와인, 진지냐(초코잔에 체리주)\n[팁]\n11:30 점심이 있으니 맛보기만",
+      "kind": "activity",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
       "sortOrder": 3
+    },
+    {
+      "date": "2026-12-03",
+      "startTime": "11:05",
+      "title": "상벤투역 아줄레주 (Estação de São Bento)",
+      "description": "역 홀 벽을 덮은 아줄레주 약 2만 장, 포르투갈 역사 장면\n무료 관람\n[팁]\n소매치기 주의, 가방은 몸 앞",
+      "kind": "activity",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 4
+    },
+    {
+      "date": "2026-12-03",
+      "startTime": "11:30",
+      "title": "가벼운 점심: 맥도날드 임페리얼 (McDonald's Imperial) · 숙소에서 스냅 준비",
+      "description": "리베르다드 광장의 옛 카페 임페리알, '세상에서 가장 아름다운 맥도날드'\n아르데코 실내, 입구 위 독수리 조각, 스테인드글라스\n11:00 오픈으로 알려짐 → 맥모닝 대신 일반 메뉴\n숙소로 돌아와 헤어·메이크업, 스냅 의상으로 갈아입기\n[착장]\n점심은 편한 차림, 스냅 의상은 숙소에서 갈아입고 이동 땐 코트 걸치기",
+      "kind": "rest",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 5
     },
     {
       "date": "2026-12-03",
@@ -364,7 +375,7 @@
       "booking": "done",
       "bookingNote": "예약 완료",
       "isKey": true,
-      "sortOrder": 4
+      "sortOrder": 6
     },
     {
       "date": "2026-12-03",
@@ -375,7 +386,7 @@
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
-      "sortOrder": 5
+      "sortOrder": 7
     },
     {
       "date": "2026-12-04",
@@ -1229,17 +1240,6 @@
       "phone": null,
       "detail": "Spotify Camp Nou · 349,373원 결제 · 20:00까지 도착 · 티켓·여권 지참",
       "url": "https://www.fcbarcelona.com/en/tickets"
-    },
-    {
-      "kind": "activity",
-      "title": "메이아 나우 (Meia-Nau) 저녁",
-      "refCode": null,
-      "startsAt": "2026-12-02T19:00:00+00:00",
-      "endsAt": null,
-      "address": "Travessa de Cedofeita 48, Porto, Portugal",
-      "phone": "+351 937 080 800",
-      "detail": "2인 · 19:00 · 예약자명 Marco Kim · 실내(Comedor) 권장",
-      "url": null
     }
   ],
   "budgetItems": [
@@ -1344,21 +1344,12 @@
     },
     {
       "category": "tour",
-      "title": "6개 다리 크루즈",
-      "status": "estimated",
-      "currency": "EUR",
-      "amountMinor": 4800,
-      "note": null,
-      "sortOrder": 12
-    },
-    {
-      "category": "tour",
       "title": "구엘 공원",
       "status": "paid",
       "currency": "EUR",
       "amountMinor": 3600,
       "note": "1인 €18",
-      "sortOrder": 13
+      "sortOrder": 12
     },
     {
       "category": "tour",
@@ -1367,7 +1358,7 @@
       "currency": "EUR",
       "amountMinor": 13000,
       "note": "1인 €65 현금",
-      "sortOrder": 14
+      "sortOrder": 13
     },
     {
       "category": "tour",
@@ -1376,7 +1367,7 @@
       "currency": "KRW",
       "amountMinor": 100000,
       "note": null,
-      "sortOrder": 15
+      "sortOrder": 14
     },
     {
       "category": "tour",
@@ -1385,7 +1376,7 @@
       "currency": "EUR",
       "amountMinor": 17000,
       "note": "현장 결제",
-      "sortOrder": 16
+      "sortOrder": 15
     },
     {
       "category": "transport",
@@ -1394,7 +1385,7 @@
       "currency": "EUR",
       "amountMinor": 10000,
       "note": null,
-      "sortOrder": 17
+      "sortOrder": 16
     },
     {
       "category": "transport",
@@ -1403,7 +1394,7 @@
       "currency": "EUR",
       "amountMinor": 14000,
       "note": null,
-      "sortOrder": 18
+      "sortOrder": 17
     },
     {
       "category": "etc",
@@ -1412,7 +1403,7 @@
       "currency": "KRW",
       "amountMinor": 13970,
       "note": null,
-      "sortOrder": 19
+      "sortOrder": 18
     },
     {
       "category": "etc",
@@ -1421,7 +1412,7 @@
       "currency": "KRW",
       "amountMinor": 60000,
       "note": null,
-      "sortOrder": 20
+      "sortOrder": 19
     },
     {
       "category": "shopping",
@@ -1430,7 +1421,7 @@
       "currency": "EUR",
       "amountMinor": 30000,
       "note": "포트와인 등",
-      "sortOrder": 21
+      "sortOrder": 20
     },
     {
       "category": "tour",
@@ -1439,7 +1430,7 @@
       "currency": "KRW",
       "amountMinor": 349373,
       "note": null,
-      "sortOrder": 22
+      "sortOrder": 21
     }
   ]
 }
