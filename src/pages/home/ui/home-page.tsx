@@ -14,7 +14,7 @@ import {
   localNow,
   toInstant,
 } from '@/shared/lib/trip-time'
-import { BulletList } from '@/shared/ui/bullet-list'
+import { BulletList, toSections } from '@/shared/ui/bullet-list'
 import { PhotoHero } from '@/shared/ui/photo-hero'
 import { Badge, Card, IconTile, ProgressBar, SectionTitle } from '@/shared/ui/primitives'
 
@@ -93,6 +93,8 @@ export const HomePage = async ({ searchParams }: PageProps<'/'>) => {
       : null
     const minutes = nextAt ? Math.max(0, Math.round((nextAt.getTime() - now.getTime()) / 60000)) : 0
     const NowIcon = current ? KIND_ICON[current.kind] : null
+    // 카드엔 첫 섹션(보통 안내)만, 나머지 섹션은 일정 탭에서 본다
+    const intro = toSections(current?.description ?? '')[0]
     const todaySpent = sumKrw(expenses.filter((e) => !e.prepaid && e.spentOn === today.date))
 
     return (
@@ -125,9 +127,9 @@ export const HomePage = async ({ searchParams }: PageProps<'/'>) => {
                 <IconTile icon={NowIcon} size={44} tone="accent" />
                 <div className="min-w-0">
                   <h2 className="text-[20px]">{current.title}</h2>
-                  {current.description && (
+                  {intro && (
                     <div className="mt-1 line-clamp-3 text-[14px] text-muted">
-                      <BulletList text={current.description} />
+                      <BulletList text={intro.lines.join('\n')} />
                     </div>
                   )}
                 </div>
