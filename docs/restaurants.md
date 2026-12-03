@@ -14,13 +14,14 @@
 
 ## 포르투
 
-다녀온 곳(목록에서 삭제): Manteigaria, Cafe Santiago, Impar Flores.
+다녀온 곳(목록에서 삭제): Manteigaria, Cafe Santiago, Impar Flores, Mercado do Bolhão.
 
 ### Meia-Nau Porto — 12/2 예약 취소(방문 안 함)
 
 - 주소: Travessa de Cedofeita 48 · 좌표 41.14979, -8.61542
 - 영업: 화~일 12:00–15:00, 19:00–22:00, 월 휴무(Time Out, 중간)
 - 메모: 해물밥, 뽈뽀, 정어리튀김, 감바스, 포트와인. 인생맛집
+- Time Out Market 지점: 상벤투역 남쪽 건물(Praça de Almeida Garrett), 숙소에서 약 150m · 일~목 10:00–23:00, 금·토 10:00–24:00(Time Out 공식, 높음) · 푸드홀이라 예약 없음, 본점과 메뉴 같은지 미확인
 
 ### Tempêro d'Maria
 
@@ -53,12 +54,6 @@
 - 영업: 매일 09:30–22:00(visitporto, 높음)
 - 메모: 통조림 선물용(가게)
 
-### Mercado do Bolhão
-
-- 주소: Rua Formosa, Porto · 좌표 41.14934, -8.60712
-- 영업: 시장 월~금 08:00–19:00, 토 08:00–18:00 / 식당 월~토 08:00–24:00 / **일요일·공휴일 휴무**(공식, 높음)
-- 메모: 길거리음식, 치즈파스타, 타파스, 하몽, 잔와인, 해산물 꼬치, 비파냐, 프란세지냐, 진지냐(초코잔에 체리주)
-
 ### Muro do Bacalhau
 
 - 주소: Cais da Estiva 122, Porto(히베이라) · 좌표 41.14046, -8.61342
@@ -75,7 +70,6 @@
 | Farol da Boa Nova            | 0.6km · 도보 10분 | 0.1km · 도보 2분  | 0.6km · 도보 10분 |
 | Mundo Fantástico da Sardinha | 0.1km · 도보 2분  | 0.6km · 도보 10분 | 1.0km · 도보 17분 |
 | Meia-Nau                     | 0.6km · 도보 11분 | 1.0km · 도보 18분 | 1.5km · 도보 25분 |
-| Mercado do Bolhão            | 0.6km · 도보 10분 | 1.1km · 도보 19분 | 1.3km · 도보 23분 |
 | Muro do Bacalhau             | 0.5km · 도보 9분  | 0.0km · 도보 1분  | 0.5km · 도보 9분  |
 
 \* 가이아 쪽. 포르투 쪽 기준점에서는 동 루이스 1세 다리를 건너야 해 실제로는 더 걸린다(히베이라 → 다리 하층 → 가이아 강변 약 5~10분 추가).
