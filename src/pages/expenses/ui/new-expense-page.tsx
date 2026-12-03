@@ -16,6 +16,11 @@ const CATEGORY_OF_KIND: Record<ItemKindType, CategoryType> = {
   transfer: 'transport',
   activity: 'tour',
   rest: 'etc',
+  shopping: 'shopping',
+  walk: 'etc',
+  drink: 'food',
+  photo: 'tour',
+  sport: 'tour',
 }
 
 export const NewExpensePage = async ({ searchParams }: PageProps<'/expenses/new'>) => {

@@ -1,13 +1,17 @@
 import {
   BedDouble,
+  Camera,
   Car,
   Ellipsis,
+  Footprints,
   Landmark,
   Moon,
   Plane,
   ShoppingBag,
   TrainFront,
+  Trophy,
   Utensils,
+  Wine,
 } from 'lucide-react'
 
 import type { CategoryType, CityType, ItemKindType } from '@/shared/db'
@@ -44,6 +48,11 @@ export const KIND_ICON: Record<ItemKindType, IconType> = {
   flight: Plane,
   transfer: Car,
   rest: Moon,
+  shopping: ShoppingBag,
+  walk: Footprints,
+  drink: Wine,
+  photo: Camera,
+  sport: Trophy,
 }
 export const KIND_LABEL: Record<ItemKindType, string> = {
   activity: '관광',
@@ -51,6 +60,11 @@ export const KIND_LABEL: Record<ItemKindType, string> = {
   flight: '항공',
   transfer: '이동',
   rest: '휴식',
+  shopping: '쇼핑',
+  walk: '산책',
+  drink: '한잔',
+  photo: '사진',
+  sport: '경기',
 }
 
 export const CATEGORY_ICON: Record<CategoryType, IconType> = {

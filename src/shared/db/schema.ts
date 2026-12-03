@@ -23,7 +23,18 @@ export const categoryEnum = pgEnum('Category', [
   'etc',
 ])
 export const currencyEnum = pgEnum('Currency', ['EUR', 'KRW'])
-export const itemKindEnum = pgEnum('ItemKind', ['activity', 'meal', 'flight', 'transfer', 'rest'])
+export const itemKindEnum = pgEnum('ItemKind', [
+  'activity',
+  'meal',
+  'flight',
+  'transfer',
+  'rest',
+  'shopping',
+  'walk',
+  'drink',
+  'photo',
+  'sport',
+])
 export const bookingNeedEnum = pgEnum('BookingNeed', ['none', 'required', 'done'])
 export const bookingKindEnum = pgEnum('BookingKind', ['flight', 'stay', 'activity'])
 export const budgetStatusEnum = pgEnum('BudgetStatus', ['paid', 'estimated'])
