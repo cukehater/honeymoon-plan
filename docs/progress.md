@@ -114,3 +114,19 @@
 - 2026-12-03 일정 아이콘 종류 확장: `ItemKind` enum에 shopping(ShoppingBag)·walk(Footprints)·drink(Wine)·photo(Camera)·sport(Trophy) 추가(`drizzle/0004_smart_slapstick.sql`, Neon 마이그레이션 적용), `KIND_ICON`·`KIND_LABEL`(entities/trip), 지출 추가 기본 카테고리 `CATEGORY_OF_KIND` 확장. 일정 17개 재분류(쇼핑 64·67·66·69·61, 산책 11·13·71·73·29·30·34·47, 한잔 12·32, 사진 53, 경기 59) 시드·DB 반영. `pnpm check` 통과, `/itinerary/2026-12-03` 브라우저 확인(아이콘 라벨 식사·쇼핑·쇼핑·식사·휴식·사진·산책·휴식·식사, 에러 0).
 - 2026-12-03 16:10 스냅 후 포토부스 클럽(Photobooth Club, Sá da Bandeira 9) €5: 일정 INSERT(itinerary_item 75, photo, map_query, sortOrder 8, 짐 싸기 54·메이아 나우 15 → 9·10), 지출 INSERT(expense 42, tour, 7,500원, 카드 가정, 75 연결). 예약 무관. 15:10 다리 상층(73) 실제로 건넜는지 미확인.
 - 2026-12-03 스냅이 모루 정원에 이어 대성당까지(사용자): itinerary_item 53 제목·경로·'약 2시간'. 다리 상층(73)은 스냅 경로에 포함돼 시드 삭제·DB hidden, 12/3 sortOrder 재번호. 시드·Neon DB 반영.
+- 2026-12-03 16:25 포테이토 프로젝트(Rua dos Caldeireiros 11) 포장 €6: 일정 INSERT(itinerary_item 76, meal), 지출 INSERT(expense 43, food, 9,000원, 카드 가정, 76 연결). 16:50 세하 두 필라르 수도원 일몰 INSERT(77, activity), `docs/todo-skipped.md`에서 세하 두 필라르 삭제. 짐 싸기(54) 17:15 → 17:45. 19:00 저녁을 메이아 나우 대신 아데가 베베 스 말(Rua de Belomonte 96, 영업시간 미확인)로: itinerary_item 15 제목·설명·map_query. 메이아 나우는 `docs/restaurants.md`에 유지(안 감). 12/3 sortOrder 재번호. 시드·Neon DB 반영.
+- 2026-12-03 짐 싸기(54)를 저녁 뒤 21:00으로(사용자), 착장 줄 삭제, sortOrder 저녁 10·짐 싸기 11. 시드·Neon DB 반영.
+- 2026-12-03 일몰 장소를 세하 두 필라르 → 모루 정원으로(사용자): itinerary_item 77 제목·설명·map_query 'Jardim do Morro'. `docs/todo-skipped.md`에서 모루 정원 일몰 줄 삭제, 세하 두 필라르 복귀. 시드·Neon DB 반영.
+- 2026-12-03 18:00 보너스 야경 스냅 약 10분 INSERT(itinerary_item 78, photo, map_query NULL — 장소 미확인), 저녁 15·짐 싸기 54 sortOrder 11·12. 지출 없음. 시드·Neon DB 반영.
+- 2026-12-03 저녁을 아데가 베베 스 말(문 안 엶) 대신 아 그라드(A Grade, Rua de São Nicolau 9)로: itinerary_item 15 시각 19:45(추정)·제목·설명(해물밥·문어구이·조개술찜·하우스 그린와인)·map_query. 지출은 금액 받으면 기록. 시드·Neon DB 반영.
+- 2026-12-03 커플 스냅 잔금 €170 지출 INSERT(expense 44, 255,000원, 현금 가정(ATM 인출분), budget_item 23·itinerary_item 53 연결). budget_item 23 status paid, booking 13 detail(경로·결제 완료), 스냅 일정 [예약] 줄 '예약금·잔금 결제 완료'. 시드·Neon DB 반영.
+- 2026-12-03 아 그라드 저녁 €75 지출 INSERT(expense 45, food, 112,500원, 카드 가정, itinerary_item 15 연결). 예약 무관.
+- 2026-12-03 저녁 뒤 숙소 가는 길: 20:45 야식 포장 포테이토 프로젝트 INSERT(itinerary_item 79, meal, map_query, sortOrder 12, 짐 싸기 54 → 13). 지출 INSERT 슈퍼복 €3(expense 46, 4,500원)·포테이토 프로젝트 €5(expense 47, 7,500원), food, 카드 가정, 둘 다 79 연결(슈퍼복 구매처 미확인). 시드·Neon DB 반영.
+- 2026-12-04 공항행 우버 €12.94 지출 INSERT(expense 48, transport, 19,410원, 카드, itinerary_item 25 연결). 예약 무관.
+- 2026-12-04 공항 추가 수하물 €50 지출 INSERT(expense 49, air, 75,000원, 카드 가정, itinerary_item 26 VY1175·budget_item 2 위탁 수하물 연결). booking 3 detail에 '위탁 수하물 공항에서 추가'. 시드·Neon DB 반영.
+- 2026-12-04 08:30 포르투 공항 면세점 포트와인 €35: 일정 INSERT(itinerary_item 80, shopping, sortOrder 2, 이후 +1), 지출 INSERT(expense 50, shopping, 52,500원, 카드 가정, 80 연결). 예약 무관. 시드·Neon DB 반영.
+- 2026-12-04 08:40 포르투 공항 아침 €6.80: 일정 INSERT(itinerary_item 81, meal, sortOrder 3, 이후 +1), 지출 INSERT(expense 51, food, 10,200원, 카드 가정). 시드·Neon DB 반영.
+- 2026-12-04 VY1175 지연(트립닷컴 공지): 출발 12:54(포르투)·도착 15:39(바르셀로나). itinerary_item 26 시각·도착 문구, booking 3 startsAt/endsAt. 27 공항→호텔 16:10, 28 '짐 맡기고 늦은 점심' → '체크인·짐 풀기'(rest) 16:50, 29 골목 산책 17:30, 30 체크인 정리 줄 삭제. 12:05 점심: 포르투 공항 INSERT(itinerary_item 82, meal), 지출 €7.80 INSERT(expense 52, food, 11,700원, 카드 가정, 82 연결). 시드·Neon DB 반영.
+- 2026-12-04 도착 후 바로 빠에야(사용자): 17:15 프라도 데 플로레스 INSERT(itinerary_item 83, meal, map_query, sortOrder 8). 그라시아 지구 골목 산책(29) 시드 삭제·DB hidden, `docs/todo-skipped.md` 바르셀로나 볼거리에 추가. 그라시아 거리 산책(30) 18:45. 시드·Neon DB 반영.
+- 2026-12-04 바르셀로나 공항 → 카사 푸스터 우버 €29.90 지출 INSERT(expense 53, transport, 44,850원, 카드, itinerary_item 27 연결). 예약 무관. 12/1 아침 실제 장소는 나타 리스보아가 아니라 파브리카 다 나타(알메이다 가레트 광장, 숙소 옆): itinerary_item 63 제목·설명·map_query, expense 25 제목. 시드·Neon DB 반영.
+- 2026-12-04 16:40 공항 출발(사용자): 공항→호텔(27) 16:40, 체크인(28) 17:10, 프라도 데 플로레스(83) 17:45, 그라시아 거리 산책(30) 19:15. 시드·Neon DB 반영.
