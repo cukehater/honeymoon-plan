@@ -51,8 +51,8 @@
       "date": "2026-12-06",
       "city": "barcelona",
       "tz": "Europe/Madrid",
-      "title": "피카소, 크리스마스 마켓, 일요일 쇼핑",
-      "note": "12/6은 상점 영업 허용일이라 큰 쇼핑몰·백화점은 보통 열어요(가게마다 선택). 보케리아는 일요일 휴무. 비 예보가 있어 실내 위주. 첫째 주 일요일이라 피카소 미술관은 무료(사전 예약)."
+      "title": "자유 일정",
+      "note": "12/6은 상점 영업 허용일이라 큰 쇼핑몰·백화점은 보통 열어요(가게마다 선택). 보케리아는 일요일 휴무."
     },
     {
       "date": "2026-12-07",
@@ -753,9 +753,9 @@
     },
     {
       "date": "2026-12-06",
-      "startTime": "09:30",
-      "title": "느긋한 조식",
-      "description": "호텔 조식 천천히, 서두를 일 없는 날\n[착장]\n비 예보 → 방수 겉옷·접이식 우산, 젖어도 되는 신발",
+      "startTime": "10:20",
+      "title": "브런치: 싱굴라르 데 람블라 92 (Singular de Rambla 92)",
+      "description": "Rambla de Catalunya 92(아샴플라), 그라시아 거리 한 블록 옆",
       "kind": "meal",
       "booking": "none",
       "bookingNote": null,
@@ -764,21 +764,21 @@
     },
     {
       "date": "2026-12-06",
-      "startTime": "11:00",
-      "title": "피카소 미술관 (Museu Picasso)",
-      "description": "10:00~19:00(공휴일 운영은 예약 때 확인), 관람 약 1시간 30분\n청년 피카소 습작과 '시녀들' 연작 위주로 보기\n끝나면 보른 골목과 산타 마리아 델 마르 성당(비 피하기 좋음)\n점심은 보른에서 즉흥, 일요일이라 문 연 곳 확인\n[예약]\n첫째 주 일요일이라 무료, 온라인 사전 예약 필수(공식 사이트, 시간대 지정)\n[착장]\n실내라 겉옷 벗기 쉽게 겹쳐 입기, 젖은 우산은 입구 보관",
-      "kind": "activity",
-      "booking": "required",
-      "bookingNote": "무료 예약",
-      "isKey": true,
+      "startTime": "11:15",
+      "title": "추러스·토스트: 라 플라우타 (La Flauta)",
+      "description": "타파스·보카디요 바\n추러스, 토스트",
+      "kind": "meal",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
       "sortOrder": 2
     },
     {
       "date": "2026-12-06",
-      "startTime": "14:30",
-      "title": "고딕 지구: 대성당 + 산타 루시아 크리스마스 마켓",
-      "description": "대성당 앞 광장, 바르셀로나에서 가장 오래된 성탄 시장\n작년 기준 매일 10:00~21:00(2026 일정은 공식 발표 전)\n[팁]\n소매치기 주의: 크로스백은 몸 앞, 지퍼 달린 코트 주머니\n[착장]\n비 예보 → 방수 겉옷·우산, 목도리",
-      "kind": "activity",
+      "startTime": "12:00",
+      "title": "숙소로 돌아와 휴식",
+      "description": null,
+      "kind": "rest",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
@@ -786,9 +786,9 @@
     },
     {
       "date": "2026-12-06",
-      "startTime": "16:00",
-      "title": "엘 코르테 잉글레스 · 그라시아 거리 쇼핑",
-      "description": "카탈루냐 광장 엘 코르테 잉글레스(백화점)부터 그라시아 거리 따라 올라가기\n12/6은 상점 영업 허용일이지만 가게마다 선택 → 영업 여부 확인\n[팁]\n대안: 마레마그눔(항구 쇼핑몰, 일요일에도 여는 편)\n[착장]\n비 오면 실내 위주, 쇼핑백 들 손 비워두기",
+      "startTime": "13:30",
+      "title": "숙소에서 나와 아이쇼핑",
+      "description": "[팁]\n일요일이라 문 닫은 가게 많음 → 슈퍼·관광지 상점 위주",
       "kind": "shopping",
       "booking": "none",
       "bookingNote": null,
@@ -797,10 +797,10 @@
     },
     {
       "date": "2026-12-06",
-      "startTime": "18:00",
-      "title": "택시로 호텔 → 휴식",
-      "description": "저녁 전 호텔에서 쉬며 갈아입기\n[착장]\n마지막 밤 저녁용 스마트 캐주얼로 갈아입기, 밤 9℃ 안팎 → 코트",
-      "kind": "transfer",
+      "startTime": "13:45",
+      "title": "COS 구경",
+      "description": "[팁]\n택스프리는 EU 마지막 출국 공항 세관 확인 필요(CDG 환승 65분)",
+      "kind": "shopping",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
@@ -808,14 +808,69 @@
     },
     {
       "date": "2026-12-06",
-      "startTime": "20:00",
-      "title": "마지막 밤 저녁: 그라시아 지구",
-      "description": "일요일 저녁 휴무 식당 많음 → 영업 여부 꼭 확인\n[착장]\n조금 차려입은 스마트 캐주얼, 밤 9℃ 안팎 → 코트",
+      "startTime": "14:30",
+      "title": "젤라또: 레세타 아르테사나 데 1957 (Receta Artesana de 1957)",
+      "description": null,
       "kind": "meal",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
       "sortOrder": 6
+    },
+    {
+      "date": "2026-12-06",
+      "startTime": "14:40",
+      "title": "사봉 (Sabon) 구경",
+      "description": "[팁]\n바디 스크럽·핸드크림 → 선물용으로 무난",
+      "kind": "shopping",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 7
+    },
+    {
+      "date": "2026-12-06",
+      "startTime": "15:10",
+      "title": "기념품 쇼핑: 1748 아르테사니아 이 코세스 (1748 Artesania i Coses)",
+      "description": "[팁]\n바르셀로나 수공예 기념품 가게 → 깨지기 쉬운 건 뽁뽁이 포장 요청(위탁 수하물)",
+      "kind": "shopping",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 8
+    },
+    {
+      "date": "2026-12-06",
+      "startTime": "17:00",
+      "title": "저녁: 캔 알레고리아 (Restaurante Can Alegoria)",
+      "description": null,
+      "kind": "meal",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 9
+    },
+    {
+      "date": "2026-12-06",
+      "startTime": "18:30",
+      "title": "올리브 오일 기념품: 엘 마켓 (El Market)",
+      "description": "[팁]\n오일은 위탁 수하물로 → 병마다 뽁뽁이·지퍼백 이중 포장",
+      "kind": "shopping",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 10
+    },
+    {
+      "date": "2026-12-06",
+      "startTime": "19:00",
+      "title": "와인·과자 사서 숙소에서 마무리",
+      "description": null,
+      "kind": "rest",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 11
     },
     {
       "date": "2026-12-07",
@@ -962,13 +1017,6 @@
           "dueNote": null,
           "checked": true,
           "sortOrder": 6
-        },
-        {
-          "title": "피카소 미술관 · 12/6 11:00",
-          "detail": "첫째 주 일요일 무료, 공식 사이트 사전 예약 필수(무료 예약은 며칠 전 오픈, 빨리 마감). QR을 두 사람 휴대폰에 저장.",
-          "dueNote": null,
-          "checked": false,
-          "sortOrder": 7
         },
         {
           "title": "스냅 작가 · 12/3 14:00",
@@ -1337,7 +1385,7 @@
       "endsAt": "2026-12-07T19:55:00+01:00",
       "address": null,
       "phone": null,
-      "detail": "바르셀로나 T1 → CDG 2G · HOP! 운항",
+      "detail": "바르셀로나 T1 → CDG 2G · HOP! 운항 · 위탁 수하물 사전 추가",
       "url": null
     },
     {
