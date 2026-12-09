@@ -130,3 +130,21 @@
 - 2026-12-04 도착 후 바로 빠에야(사용자): 17:15 프라도 데 플로레스 INSERT(itinerary_item 83, meal, map_query, sortOrder 8). 그라시아 지구 골목 산책(29) 시드 삭제·DB hidden, `docs/todo-skipped.md` 바르셀로나 볼거리에 추가. 그라시아 거리 산책(30) 18:45. 시드·Neon DB 반영.
 - 2026-12-04 바르셀로나 공항 → 카사 푸스터 우버 €29.90 지출 INSERT(expense 53, transport, 44,850원, 카드, itinerary_item 27 연결). 예약 무관. 12/1 아침 실제 장소는 나타 리스보아가 아니라 파브리카 다 나타(알메이다 가레트 광장, 숙소 옆): itinerary_item 63 제목·설명·map_query, expense 25 제목. 시드·Neon DB 반영.
 - 2026-12-04 16:40 공항 출발(사용자): 공항→호텔(27) 16:40, 체크인(28) 17:10, 프라도 데 플로레스(83) 17:45, 그라시아 거리 산책(30) 19:15. 시드·Neon DB 반영.
+- 2026-12-04 바르셀로나는 웬만하면 도보(사용자): 12/5 17:30·12/6 18:00 '택시로 호텔 → 휴식' → '호텔로 돌아와 휴식'(rest). 12/7 공항 택시는 짐 때문에 유지. 시드·Neon DB 반영.
+- 2026-12-04 빠에야를 프라도 데 플로레스 → 카사 린콘 데 그라시아(Còrsega 298~300, 호텔 약 300m, 저녁 19:30~)로(사용자): itinerary_item 83 19:30 제목·설명·map_query, sortOrder 9. 그라시아 거리 산책(30) 17:45·sortOrder 8로 앞당김. 시드·Neon DB 반영. 메뉴 실물 미확인.
+- 2026-12-04 숙소에서 바로 식당(사용자): 카사 린콘(83) 18:15·sortOrder 8, 설명 '저녁 19:30부터' 삭제. 그라시아 거리 산책(30) 저녁 뒤 20:00·sortOrder 9. 시드·Neon DB 반영.
+- 2026-12-04 카사 린콘 데 그라시아 저녁 €63.80 지출 INSERT(expense 54, food, 95,700원, 카드 가정, itinerary_item 83 연결). 예약 무관.
+- 2026-12-04 저녁 후 그라시아 거리 산책(30) 19:00(추정, 저녁과 19:25 사이). 19:25 야식 포장 INSERT(itinerary_item 84, meal, map_query '99 Cheesecake Barcelona', sortOrder 10): 슈퍼마켓 물·화이트와인 €8.89(expense 55, 13,335원)·99 치즈케이크 €8.08(expense 56, 12,120원), food, 카드 가정, 84 연결. 루프탑 한 잔(32)을 19:45 '숙소에서 와인·치즈케이크와 휴식'(rest, map_query NULL)으로, 루프탑은 `docs/todo-skipped.md`로. `docs/restaurants.md`에서 99 Cheesecake 삭제(방문, 지점 미확인). 시드·Neon DB 반영.
+- 2026-12-05 09:00 '우버로 구엘 공원' INSERT(itinerary_item 85, transfer, sortOrder 1, 12/5 나머지 +1), 지출 €9.94 INSERT(expense 57, transport, 14,910원, 카드, 85 연결). 예약 무관. 시드·Neon DB 반영.
+- 2026-12-04 순서 정정(사용자): 야식 포장(84) 19:25·sortOrder 9 → 그라시아 거리 산책(30) 19:40·sortOrder 10 → 숙소 휴식(32) 21:00 도착. 시드·Neon DB 반영.
+- 2026-12-05 11:00 브런치 365 오브라도르(Travessera de Dalt 72) €16.75: 일정 INSERT(itinerary_item 86, meal, map_query '365 Obrador Travessera de Dalt 72 Barcelona', sortOrder 3, 이후 +1), 지출 INSERT(expense 58, food, 25,125원, 카드 가정, 86 연결). 그라시아 골목 산책(34) 11:15 → 11:45(추정). 예약 무관. 365 오브라도르는 `docs/restaurants.md`에 없음. 시드·Neon DB 반영.
+- 2026-12-05 브런치 후 숙소 복귀(사용자): 그라시아 골목 산책(34)을 11:45 '숙소로 돌아와 휴식'(rest, map_query NULL)으로. 골목 산책은 `docs/todo-skipped.md`에 이미 있음. 13:00 가우디 대로 점심(35)은 미정이라 유지. 시드·Neon DB 반영.
+- 2026-12-05 13:00 가우디 대로 점심 삭제, 사그라다 관람 뒤 식사로(사용자): itinerary_item 35를 17:30 '늦은 점심: 사그라다 근처 이베리코'(후보 Puertecillo·Enrique Tomás, 식당 미정, map_query NULL)로 바꿔 연못(37) 뒤 sortOrder 7, 사그라다 36·연못 37 sortOrder 5·6, 호텔 휴식(60) 17:30 → 18:30. 시드·Neon DB 반영.
+- 2026-12-05 14:30 사그라다 입장 전 라 셀렉타 데 추로스(사그라다 광장 26) 추러스 €6.50: 일정 INSERT(itinerary_item 87, meal, map_query, sortOrder 5, 이후 +1), 지출 INSERT(expense 59, food, 9,750원, 카드 가정, 87 연결). 시각은 메시지 받은 현지 시각 기준. `docs/restaurants.md`에서 La Selecta de Churros 삭제(방문). 예약 무관. 시드·Neon DB 반영.
+- 2026-12-05 365 오브라도르 → 호텔 우버 €9.96 지출 INSERT(expense 60, transport, 14,940원, 카드, itinerary_item 34 '숙소로 돌아와 휴식' 연결). 일정 추가 없음, 예약 무관.
+- 2026-12-05 사그라다 이후 실제 동선(사용자): 연못(37) 17:00 → 15:40, 16:00 '바르셀로나 익스히비션 구경' INSERT(itinerary_item 88, activity, 시각 추정, 장소·정체 미확인, map_query NULL), 16:30 늦은 점심 브라세리아 바르셀로나(35, Aragó 364, 제목·설명·map_query), sortOrder 연못 7·88 8·35 9·호텔 휴식 60 10·경기 59 11. 지출 €87 INSERT(expense 61, food, 130,500원, 카드 가정, 35 연결). 예약 무관. 시드·Neon DB 반영.
+- 2026-12-05 경기 전 동선(사용자 선택): 17:30 '그라시아 거리 산책하며 호텔로' INSERT(itinerary_item 89, walk, map_query 'Passeig de Gràcia Barcelona', sortOrder 10), 호텔 휴식(60) 18:30·경기(59) sortOrder 11·12. 시드·Neon DB 반영.
+- 2026-12-05 20:06 '호텔 → 캄 노우' INSERT(itinerary_item 90, transfer, sortOrder 12, 시각은 메시지 받은 현지 시각, 이동수단 미확인), 지출 €15.95 INSERT(expense 62, transport, 23,925원, 카드 가정, 90 연결). 경기(59) 시작 20:00 → 21:00(킥오프), sortOrder 13. 시드·Neon DB 반영.
+- 2026-12-05 23:10 '우버로 캄 노우 → 호텔' INSERT(itinerary_item 91, transfer, sortOrder 14), 지출 €11.60 INSERT(expense 63, transport, 17,400원, 카드, 91 연결). 시드·Neon DB 반영.
+- 2026-12-05 지출 2건 INSERT(food, 카드 가정, 일정 추가 없음): 365 오브라도르 → 호텔 우버 타기 전 슈퍼마켓 물 €2(expense 64, 3,000원, itinerary_item 34 연결), 브라세리아 → 호텔 가는 길 마트 와인·안주 €18.18(expense 65, 27,270원, itinerary_item 89 그라시아 거리 산책하며 호텔로 연결). 예약 무관.
+- 2026-12-05 23:30(추정) '숙소에서 와인·과자로 마무리' INSERT(itinerary_item 92, rest, sortOrder 15). 지출 없음. 시드·Neon DB 반영.

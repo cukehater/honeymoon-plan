@@ -544,9 +544,9 @@
     },
     {
       "date": "2026-12-04",
-      "startTime": "17:45",
-      "title": "늦은 점심: 프라도 데 플로레스 (Prado de Flores) 빠에야",
-      "description": "Carrer de Santa Anna 11(고딕, 카탈루냐 광장 근처), 매일 09:00–01:00\n빠에야, 뽈뽀\n[예약]\n온라인·전화 932 50 90 72\n[팁]\n빠에야는 조리 20~30분 → 앉자마자 주문\n[착장]\n니트 한 장에 가벼운 코트",
+      "startTime": "18:15",
+      "title": "저녁: 카사 린콘 데 그라시아 (Casa Rincón de Gràcia) 빠에야",
+      "description": "Carrer de Còrsega 298~300(번지 출처 다름)\n해물 빠에야(paella de marisco) 2인분\n곁들임: 판 콘 토마테, 크로케타, 파드론 고추\n디저트: 크레마 카탈라나 · 술: 카바 또는 하우스 와인\n[팁]\n빠에야는 조리 20~30분 → 앉자마자 주문\n[착장]\n니트에 코트(밤 10℃ 안팎)",
       "kind": "meal",
       "booking": "none",
       "bookingNote": null,
@@ -555,10 +555,10 @@
     },
     {
       "date": "2026-12-04",
-      "startTime": "19:15",
-      "title": "그라시아 거리 산책",
-      "description": "카사 바트요·카사 아마트예르는 외관만, 크리스마스 조명\n[착장]\n명품 거리라 단정한 캐주얼, 밤 10℃ 안팎 → 코트",
-      "kind": "walk",
+      "startTime": "19:25",
+      "title": "야식 포장: 슈퍼마켓 물·화이트와인 · 99 치즈케이크",
+      "description": "99 Cheesecake: 오리지널 치즈케이크, 피스타치오\n숙소에서 먹기",
+      "kind": "meal",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
@@ -566,14 +566,36 @@
     },
     {
       "date": "2026-12-04",
-      "startTime": "22:00",
-      "title": "카사 푸스터 루프탑 테라스 한 잔",
-      "description": "호텔 옥상에서 바르셀로나 야경\n겨울 운영 여부·시간은 체크인 때 프런트 확인\n[팁]\n닫혀 있으면 호텔 1층 바나 그라시아 지구 바에서 한 잔\n[착장]\n밤 8℃ 안팎 → 디너 차림에 코트·목도리",
-      "kind": "drink",
+      "startTime": "19:40",
+      "title": "그라시아 거리 산책",
+      "description": "카사 바트요·카사 아마트예르는 외관만, 크리스마스 조명\n[착장]\n명품 거리라 단정한 캐주얼, 밤 10℃ 안팎 → 코트",
+      "kind": "walk",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 10
+    },
+    {
+      "date": "2026-12-04",
+      "startTime": "21:00",
+      "title": "숙소에서 와인·치즈케이크와 휴식",
+      "description": "카사 푸스터 객실에서 야식\n[팁]\n다음 날 구엘 공원 09:30 입장",
+      "kind": "rest",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
       "sortOrder": 11
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "09:00",
+      "title": "우버로 구엘 공원",
+      "description": null,
+      "kind": "transfer",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 1
     },
     {
       "date": "2026-12-05",
@@ -584,29 +606,40 @@
       "booking": "done",
       "bookingNote": "사전 예매",
       "isKey": true,
-      "sortOrder": 1
-    },
-    {
-      "date": "2026-12-05",
-      "startTime": "11:15",
-      "title": "그라시아 골목 산책하며 내려오기",
-      "description": "비레이나 광장, 솔 광장 주변 카페에서 커피\n[착장]\n볕 든 광장은 따뜻 → 벗기 쉬운 겹쳐 입기, 돌길이라 운동화",
-      "kind": "walk",
-      "booking": "none",
-      "bookingNote": null,
-      "isKey": false,
       "sortOrder": 2
     },
     {
       "date": "2026-12-05",
-      "startTime": "13:00",
-      "title": "점심: 가우디 대로 테라스",
-      "description": "사그라다 바로 앞 보행자 거리, 성당 보며 여유 있게\n[착장]\n볕 있으면 14℃ 안팎, 그늘 대비 목도리는 가방에",
+      "startTime": "11:00",
+      "title": "브런치: 365 오브라도르 (365 Obrador)",
+      "description": "Travessera de Dalt 72(그라시아), 빵집 카페 체인\n커피, 크루아상, 보카디요",
       "kind": "meal",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
       "sortOrder": 3
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "11:45",
+      "title": "숙소로 돌아와 휴식",
+      "description": "사그라다 파밀리아 전 호텔에서 쉬기\n[팁]\n14:30까지 사그라다 입구 도착",
+      "kind": "rest",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 4
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "14:30",
+      "title": "추러스: 라 셀렉타 데 추로스 (La Selecta de Churros)",
+      "description": "Plaça de la Sagrada Família 26, 사그라다 광장\n피스타치오 추러스",
+      "kind": "meal",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 5
     },
     {
       "date": "2026-12-05",
@@ -617,40 +650,106 @@
       "booking": "done",
       "bookingNote": "사전 예매",
       "isKey": true,
-      "sortOrder": 4
+      "sortOrder": 6
     },
     {
       "date": "2026-12-05",
-      "startTime": "17:00",
+      "startTime": "15:40",
       "title": "가우디 광장 연못에서 본 사그라다",
       "description": "관람 끝나고 바로, 30분 정도\n성당 동쪽 가우디 광장 연못 건너편에서 '탄생의 파사드' 반영\n일몰 17:20경, 조명 켜질 때까지 조금 머물러도 좋음\n[착장]\n해 지면 8~10℃ → 목도리·장갑",
       "kind": "activity",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
-      "sortOrder": 5
+      "sortOrder": 7
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "16:00",
+      "title": "바르셀로나 익스히비션 구경",
+      "description": null,
+      "kind": "activity",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 8
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "16:30",
+      "title": "늦은 점심: 브라세리아 바르셀로나 (Braseria Barcelona)",
+      "description": "Carrer d'Aragó 364(아샴플라), 아르헨티나식 숯불구이\n엠파나다, 엔트라냐(안창살), 오호 데 비페(꽃등심), 치미추리\n[팁]\n굽기: 아 푼토(미디엄), 푼토 메노스(미디엄 레어)\n[착장]\n해 지면 8~10℃ → 목도리·장갑",
+      "kind": "meal",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 9
     },
     {
       "date": "2026-12-05",
       "startTime": "17:30",
-      "title": "택시로 호텔 → 휴식",
+      "title": "그라시아 거리 산책하며 호텔로",
+      "description": "카사 바트요·카사 밀라 외관, 크리스마스 조명\n[착장]\n해 지면 8~10℃ → 목도리·장갑",
+      "kind": "walk",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 10
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "18:30",
+      "title": "호텔로 돌아와 휴식",
       "description": "경기 전 쉬며 따뜻하게 갈아입기\n[착장]\n밤 야외 관중석 → 두꺼운 겉옷·목도리·장갑",
+      "kind": "rest",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 11
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "20:06",
+      "title": "호텔 → 캄 노우",
+      "description": null,
       "kind": "transfer",
       "booking": "none",
       "bookingNote": null,
       "isKey": false,
-      "sortOrder": 6
+      "sortOrder": 12
     },
     {
       "date": "2026-12-05",
-      "startTime": "20:00",
+      "startTime": "21:00",
       "title": "FC 바르셀로나 vs 셀타 비고 (캄 노우)",
       "description": "라리가 · 21:00 킥오프, Spotify Camp Nou\n저녁은 경기장 주변(레스 코르츠)이나 경기장 매점에서 간단히\n[예약]\n모바일 티켓·여권 지참\n킥오프 시각은 바뀔 수 있으니 전날 구단 앱 확인\n[팁]\n큰 가방은 반입 제한 → 크로스백만\n[착장]\n야외 관중석 밤 8℃ 안팎 → 두꺼운 겉옷·목도리·장갑",
       "kind": "sport",
       "booking": "done",
       "bookingNote": "사전 예매",
       "isKey": true,
-      "sortOrder": 7
+      "sortOrder": 13
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "23:10",
+      "title": "우버로 캄 노우 → 호텔",
+      "description": null,
+      "kind": "transfer",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 14
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "23:30",
+      "title": "숙소에서 와인·과자로 마무리",
+      "description": "카사 푸스터 객실에서 낮에 사 온 와인·안주",
+      "kind": "rest",
+      "booking": "none",
+      "bookingNote": null,
+      "isKey": false,
+      "sortOrder": 15
     },
     {
       "date": "2026-12-06",
